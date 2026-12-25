@@ -1,131 +1,231 @@
+/* Shared colors */
+:root {
+  color-scheme: dark;
+  --background: #101417;
+  --panel: #171e22;
+  --line: #303b40;
+  --text: #c4ced2;
+  --heading: #f4f7f6;
+  --mint: #78e6bf;
+}
 
 body {
-  background-color: #1f1c25;
-  color: #f0e6d1;
-  font-family: "Luminari", "Georgia", serif;
-  line-height: 1.7;
-  margin: 0;
-  padding: 20px;
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
+  max-width: 66rem;
+  margin: auto;
+  padding: 0 5%;
+  background: var(--background);
+  color: var(--text);
+  font: 1.1rem/1.7 system-ui, sans-serif;
 }
 
-b {
-  font-weight: 900;
+a { color: var(--mint); text-underline-offset: 0.25em; }
+a:hover { color: white; }
+a:focus-visible { outline: 2px solid var(--mint); outline-offset: 4px; }
+
+/* Navigation and footer */
+header, nav, footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  color: #dda15e;
-  margin-top: 24px;
-  margin-bottom: 16px;
-  text-shadow: 2px 2px 4px #000;
+header, footer { padding: 1.4rem 0; }
+header { border-bottom: 1px solid var(--line); }
+footer { justify-content: flex-end; border-top: 1px solid var(--line); font-size: 0.95rem; }
+.brand {
+  font-size: clamp(1rem, 5vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.7rem;
+  text-align: center;
+}
+.brand span { font-family: monospace; }
+nav {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  font-size: 1rem;
 }
 
-h1 {
-  font-size: 2.5em;
-}
-
-h2 {
-  font-size: 2em;
-}
-
-h3 {
-  font-size: 1.5em;
-}
-
-h4,
-h5,
-h6 {
-  font-size: 1.2em;
-}
-
-a {
-  color: #e0a96d;
+/* Match the About and Skills buttons to the navigation. */
+header a, p > a:is([href$="/about/"], [href$="/skills/"]) {
+  display: inline-block;
+  color: var(--mint);
   text-decoration: none;
-  border-bottom: 2px solid #e0a96d;
+  background: #152623;
+  border: 1px solid #30534a;
+  border-radius: 0.55rem;
+  padding: 0.5rem 0.85rem;
+  font-weight: 600;
 }
 
-a:hover {
-  color: #f4a261;
-  border-color: #f4a261;
+header a:is(:hover, :focus-visible),
+p > a:is([href$="/about/"], [href$="/skills/"]):is(:hover, :focus-visible) {
+  color: var(--background);
+  background: var(--mint);
+  border-color: var(--mint);
 }
 
-ul,
-ol {
-  padding-left: 30px;
+/* Reading width and headings */
+main { margin: 4rem 0; }
+p { max-width: 65ch; }
+h1, h2, h3 { color: var(--heading); line-height: 1.15; }
+h1 {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  letter-spacing: -0.05em;
+  margin: 0 0 1.5rem;
+}
+h2 { clear: both; padding-top: 2rem; font-size: 1.7rem; letter-spacing: -0.03em; }
+h3 { margin: 2rem 0 0; color: var(--mint); font-size: 1.15rem; }
+h3 + p { margin-top: 0.5rem; }
+b { color: var(--heading); }
+
+/* Keep the homepage introduction compact above the project cards. */
+main:has(img[src$="/chip.svg"]) { margin-top: 1rem; }
+p:first-child { max-width: none; margin: 0; }
+img[src$="/chip.svg"] { float: right; width: min(33%, 18rem); margin: 0 0 1rem 4%; }
+p:first-child + h1 {
+  font-size: clamp(1.875rem, 3vw, 2.25rem);
+  margin-bottom: 0.5rem;
+}
+main:has(img[src$="/chip.svg"]) p:not(:first-child) {
+  max-width: 78ch;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0.5rem 0;
+}
+main:has(img[src$="/chip.svg"]) h2 {
+  margin: 1.25rem 0 0.5rem;
+  padding-top: 0;
+  font-size: 1.4rem;
+}
+main:has(img[src$="/chip.svg"]) h2:first-of-type {
+  clear: none;
+  margin-top: 1rem;
 }
 
-code {
-  background-color: #3c3c42;
-  border-radius: 6px;
-  color: #e9c46a;
-  padding: 0.4em 0.6em;
-  font-family: "Courier New", monospace;
+/* Keep the homepage buttons together when there’s room for both. */
+main:has(img[src$="/chip.svg"]) p:has(> a[href$="/about/"] + a[href$="/skills/"]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  max-width: none;
+  margin-block: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
 }
 
-pre code {
+/* Give wide screenshots room beyond the text column without stretching smaller images. */
+p:has(> img[src*="/images/"]) {
+  max-width: none;
+  margin-block: 1.5rem;
+}
+
+img[src*="/images/"] {
+  display: block;
+  box-sizing: border-box;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+img[src*="/images/home-server/"][src$=".svg"] {
+  max-width: min(100%, 480px);
+}
+
+img[src*="/images/"] + a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Project and contact cards come from Markdown lists. */
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 1rem;
+  list-style: none;
   padding: 0;
 }
 
-pre {
-  background-color: #3c3c42;
-  border-radius: 6px;
-  padding: 1em;
-  overflow: auto;
-  box-shadow: 2px 2px 6px #000;
+li {
+  overflow-wrap: anywhere;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1.4rem;
+  font-size: 1rem;
 }
 
-blockquote {
-  background-color: #2e2c35;
-  border-left: 4px solid #8d99ae;
-  padding-left: 2em;
-  margin-left: 0;
-  padding-top: 0.5em;
-  padding-bottom: 0.5em;
-  padding-right: 0.5em;
-  color: #ddd;
-  font-style: italic;
+li a:first-child {
+  display: block;
+  font-size: 1.16rem;
+  font-weight: 650;
+  line-height: 1.4;
+  margin-bottom: 0.7rem;
+  text-decoration: none;
 }
 
-img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 6px;
-  border: 3px solid #3c3c42;
-  box-shadow: 3px 3px 6px #000;
+li a:first-child::after { content: " →"; }
+li a:hover { text-decoration: underline; }
+li:focus-within { border-color: var(--mint); }
+
+/* Keep repository links aligned at the bottom of each row of cards. */
+li:has(> a + a) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
-::-webkit-scrollbar {
-  width: 12px;
-  height: 12px;
+li > a + a {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  font-size: 0.95rem;
 }
 
-::-webkit-scrollbar-track {
-  background: #1f1c25;
-  border-radius: 6px;
+li > a + a::after { content: " ↗"; }
+
+/* Skills under each subheading use compact rows instead of project cards. */
+h2:has(+ ul > li > b:first-child) {
+  color: var(--mint);
+  font-size: 1.25rem;
+  margin: 2rem 0 0;
+  padding-top: 0;
 }
 
-::-webkit-scrollbar-thumb {
-  background-color: #3c3c42;
-  border-radius: 6px;
-  border: 3px solid #1f1c25;
+ul:has(> li > b:first-child) {
+  display: block;
+  max-width: 54rem;
+  margin: 0.5rem 0 0;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background-color: #5a5466;
+li:has(> b:first-child) {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.5rem 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
 }
 
-* {
-  scrollbar-width: thin;
-  scrollbar-color: #3c3c42 #1f1c25;
+/* Give the navigation its own row when the header gets crowded. */
+@media (max-width: 64rem) {
+  header { flex-direction: column; gap: 0.75rem; }
 }
 
-::-webkit-scrollbar-corner {
-  background: #1f1c25;
+/* Stack the cards and keep navigation visible on phones. */
+@media (max-width: 52rem) {
+  ul { grid-template-columns: 1fr; }
+  main { margin: 2.5rem 0; }
+}
+
+@media (max-width: 38rem) {
+  li:has(> b:first-child) { grid-template-columns: 1fr; gap: 0; }
+  header a { padding-inline: 0.65rem; }
+  img[src$="/chip.svg"] { display: none; }
+  body { font-size: 1rem; }
+  footer { gap: 0.5rem; font-size: 0.85rem; }
 }

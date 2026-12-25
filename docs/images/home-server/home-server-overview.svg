@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="756" viewBox="0 0 640 756"
+     role="img" aria-labelledby="title description">
+  <title id="title">Home server overview</title>
+  <desc id="description">Tailscale provides private remote access to one PC running Proxmox VE. OpenMediaVault shares files and Proxmox Backup Server backs up guests. Prometheus and Grafana track metrics, while Beszel checks service health. Encrypted backups and alerts leave the host.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 21px; fill: #c4ced2; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; }
+    .heading { font-size: 25px; font-weight: bold; fill: #f4f7f6; }
+    .label { font-size: 18px; font-weight: bold; letter-spacing: 0.8px; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+  </style>
+
+  <rect width="640" height="756" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">Home server overview</text>
+  <g class="line" stroke-width="2">
+    <path d="M432 44h46l18-18h75m-62 18h34l10 10h52"/>
+    <circle cx="577" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <!-- Remote access -->
+  <rect class="panel" x="20" y="80" width="600" height="88" rx="14"/>
+  <g class="line">
+    <path d="M47 132v-26h42v10m-15 16H40l5 7h29"/>
+    <rect x="80" y="121" width="16" height="25" rx="3"/>
+    <path d="M296 124h48m-40-8-8 8 8 8m32-16 8 8-8 8"/>
+    <rect x="380" y="119" width="30" height="23" rx="4"/>
+    <path d="M386 119v-6a9 9 0 0 1 18 0v6m-9 9v5"/>
+    <path d="M320 168v32m-7-7 7 7 7-7"/>
+  </g>
+  <text x="112" y="132">Remote devices</text>
+  <text class="heading" x="430" y="119">Tailscale</text>
+  <text x="430" y="145">Private access</text>
+
+  <!-- The outer boundary groups the services that share one computer. -->
+  <rect x="20" y="204" width="600" height="398" rx="18" fill="#132523" stroke="#589b87" stroke-width="2"/>
+  <g class="line">
+    <rect x="42" y="224" width="42" height="16" rx="3"/>
+    <rect x="42" y="246" width="42" height="16" rx="3"/>
+    <path d="M50 232h10m14 0h1m-25 22h10m14 0h1"/>
+  </g>
+  <text class="heading" x="102" y="251">Proxmox VE</text>
+  <text x="594" y="251" text-anchor="end">One physical PC</text>
+
+  <rect class="panel" x="38" y="282" width="274" height="142" rx="12"/>
+  <g class="line">
+    <path d="M59 330v-24h12l5 6h17v18z"/>
+  </g>
+  <text class="label mint" x="108" y="324">VIRTUAL MACHINE</text>
+  <text class="heading" x="58" y="368">File sharing</text>
+  <text x="58" y="399">OpenMediaVault</text>
+
+  <rect class="panel" x="328" y="282" width="274" height="142" rx="12"/>
+  <g class="line signal">
+    <path d="M349 305v26h34m-30-9 9-9 7 5 12-14"/>
+  </g>
+  <text class="label blue" x="398" y="324">CONTAINER</text>
+  <text class="heading" x="348" y="368">Host metrics</text>
+  <text x="348" y="399">Prometheus + Grafana</text>
+
+  <rect class="panel" x="38" y="440" width="274" height="142" rx="12"/>
+  <g class="line">
+    <ellipse cx="76" cy="468" rx="16" ry="6"/>
+    <path d="M60 468v18a16 6 0 0 0 32 0v-18m-32 9a16 6 0 0 0 32 0"/>
+  </g>
+  <text class="label mint" x="108" y="482">VIRTUAL MACHINE</text>
+  <text class="heading" x="58" y="526">Local backups</text>
+  <text x="58" y="557">Proxmox Backup Server</text>
+
+  <rect class="panel" x="328" y="440" width="274" height="142" rx="12"/>
+  <g class="line signal">
+    <path d="M348 478h8l6-15 8 28 6-13h8"/>
+  </g>
+  <text class="label blue" x="398" y="482">CONTAINER</text>
+  <text class="heading" x="348" y="526">Service health</text>
+  <text x="348" y="557">Beszel</text>
+
+  <!-- External destinations -->
+  <path class="line" d="M175 602v35m-8-8 8 8 8-8"/>
+  <path class="line signal" d="M465 602v35m-8-8 8 8 8-8"/>
+  <rect x="20" y="642" width="292" height="94" rx="14" fill="#152b27" stroke="#589b87"/>
+  <rect x="328" y="642" width="292" height="94" rx="14" fill="#182733" stroke="#557ba0"/>
+  <g text-anchor="middle">
+    <text class="heading mint" x="166" y="682">Off-site backups</text>
+    <text x="166" y="713">Encrypted copies</text>
+    <text class="heading blue" x="474" y="682">Alerts</text>
+    <text x="474" y="713">Failure notifications</text>
+  </g>
+</svg>

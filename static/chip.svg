@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+  <title>Chip and circuit traces</title>
+  <defs>
+    <!-- Reuse the same traces and pins on all four edges. -->
+    <g id="edge" fill="none">
+      <path stroke="#386058" stroke-width="1.5"
+        d="M140 100V67L106 33H72 M160 100V51L136 27 M180 100V20
+           M200 100V60 M220 100V45L241 24 M240 100V72L272 40H314 M260 100V84L283 61H303"/>
+      <g stroke="#72d8b4" stroke-width="2">
+        <circle cx="72" cy="33" r="4"/><circle cx="136" cy="27" r="3"/>
+        <circle cx="180" cy="20" r="3"/><circle cx="200" cy="60" r="4"/>
+        <circle cx="241" cy="24" r="3"/><circle cx="314" cy="40" r="4"/>
+        <circle cx="303" cy="61" r="3"/>
+      </g>
+      <path stroke="#98d7c2" stroke-width="7"
+        d="M140 86v16 M160 86v16 M180 86v16 M200 86v16 M220 86v16 M240 86v16 M260 86v16"/>
+    </g>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="4" r="1" fill="#2a383c"/>
+    </pattern>
+  </defs>
+  <rect x="20" y="4" width="360" height="352" fill="url(#dots)"/>
+  <use href="#edge"/>
+  <use href="#edge" transform="rotate(90 200 180)"/>
+  <use href="#edge" transform="rotate(180 200 180)"/>
+  <use href="#edge" transform="rotate(270 200 180)"/>
+  <!-- Package and blocks on the die -->
+  <rect x="118" y="98" width="164" height="164" rx="12" fill="#1c3935" stroke="#72d8b4" stroke-width="2"/>
+  <circle cx="130" cy="110" r="3" fill="#98d7c2"/>
+  <rect x="138" y="118" width="124" height="124" rx="4" fill="#101417" stroke="#589b87"/>
+  <g fill="#78e6bf">
+    <path d="M146 126h30v30h-30z M181 126h30v30h-30z M146 161h30v30h-30z M181 161h30v30h-30z"/>
+    <path opacity=".6" d="M216 126h38v65h-38z M146 196h65v38h-65z"/>
+    <path opacity=".35" d="M216 196h38v38h-38z"/>
+  </g>
+  <path stroke="#1c3935" stroke-width="2" d="M222 135h26 M222 144h26 M222 153h26 M222 162h26 M222 171h26 M222 180h26 M155 202v26 M164 202v26 M173 202v26 M182 202v26 M191 202v26 M200 202v26"/>
+</svg>

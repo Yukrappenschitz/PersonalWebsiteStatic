@@ -1,16 +1,28 @@
-<!--given html template-->
-
 <!doctype html>
-<html>
+<html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{{ Title }}</title>
-    <link href="/index.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ Title }} · A.S.C. Personal Website</title>
+    <link rel="stylesheet" href="/index.css">
   </head>
+  <body id="top">
+    <header>
+      <a class="brand" href="/"><span aria-hidden="true">&gt;_</span> A.S.C. Personal Website</a>
+      <nav aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/projects/">Projects</a>
+        <a href="/about/">About</a>
+        <a href="/skills/">Skills</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+    </header>
 
-  <body>
-    <article>{{ Content }}</article>
+    <main>{{ Content }}</main>
+
+    <footer>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
-</html> 
-
+</html>

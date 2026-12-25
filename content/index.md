@@ -1,48 +1,25 @@
+![Illustration of a chip on a circuit board](/chip.svg)
 
+# Hello!
 
-# Tolkien Fan Club
+My name is Ahmad, and I’m currently self-studying computer science, working toward a career in software engineering and actively looking for work. If you’re hiring, feel free to [contact me!](/contact/) :)
 
-![JRR Tolkien sitting](/images/tolkien.png)
+This is my first attempt at building a personal website and portfolio, which I started as a learning project. A lot of what I know comes from building smaller versions of things I use and figuring out how they work behind the scenes.
 
-Here's the deal, **I DO NOT (JK this is for testing)like Tolkien**.
+I also cast ghoulish and ghastly curses upon particularly stubborn software bugs. When the dark arts fail me, I consult my tribunal, presided over by First Counsel Gemini the Gracious, Sir Claude the Conniving and Emperor Codex the Clever.
 
-> "I am in fact a Hobbit in all but size."
->
-> -- J.R.R. Tolkien
+## Future Goal
 
-## Blog posts
+In the future, I want to set up a hobby chip fab in a garage or a rented space. I’d like to design and fabricate my own system on a chip (SoC) using older fabrication equipment and tools that I can scrounge up from equipment sales alongside some simpler tooling that I even have a chance of making myself.
 
-- [Why Glorfindel is More Impressive than Legolas](/blog/glorfindel)
-- [Why Tom Bombadil Was a Mistake](/blog/tom)
-- [The Unparalleled Majesty of "The Lord of the Rings"](/blog/majesty)
+I want to write the microcode for the chip and build a small operating system from scratch, right down to the kernel, drivers and file systems. I’d like to write my own programming language and applications, too. Mostly, I want to understand how all these things that seem to run on fairy dust, math, boolean logic, sacrifices to the Machine God (joking ofc, praise be to the Omnissiah) and miracles actually work.
 
-## Reasons I like Tolkien
+[More about me →](/about/) [My Skills and Tools →](/skills/)
 
-- You can spend years studying the legendarium and still not understand its depths
-- It can be enjoyed by children and adults alike
-- Disney _didn't ruin it_ (okay, but Amazon might have)
-- It created an entirely new genre of fantasy
+## Selected projects
 
-## My favorite characters (in order)
+- [Home Server](/projects/home-server/) I turned an old PC into a home server using Proxmox VE. I set up network storage, remote access, monitoring and alerts. I also automated off-site backups and tested restoring them.
+- [AI Coding Agent and Harness](/projects/ai-agent/) I built a terminal-based AI coding agent and wrote a Python harness that lets it read and edit files, run scripts and attempt to fix bugs. [View on GitHub](https://github.com/Yukrappenschitz/BuildAnAIAgent)
+- [Static Site Generator](/projects/site-generator/) I wrote my own static site generator and Markdown parser in Python, along with unit tests and build scripts. You’re looking at the result. [View on GitHub](https://github.com/Yukrappenschitz/StaticSiteGenerator)
 
-1. Gandalf
-2. Bilbo
-3. Sam
-4. Glorfindel
-5. Galadriel
-6. Elrond
-7. Thorin
-8. Sauron
-9. Aragorn
-
-Here's what `elflang` looks like (the perfect coding language):
-
-```
-func main(){
-    fmt.Println("Aiya, Ambar!")
-}
-```
-
-Want to get in touch? [Contact me here](/contact).
-
-This site was generated with a custom-built [static site generator](https://www.boot.dev/courses/build-static-site-generator-python) from the course on [Boot.dev](https://www.boot.dev).
+[All projects →](/projects/)
