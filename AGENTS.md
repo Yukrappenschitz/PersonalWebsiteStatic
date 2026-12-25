@@ -11,6 +11,14 @@ This portfolio uses a custom Python static site generator with its own Markdown-
 - Discuss new dependencies and major architectural changes first.
 - Explain what changed, why and how to reproduce it. For significant changes, summarize checks and documentation updates needed.
 
+## Commit messages
+
+Start with a category and number, then a short summary (e.g. `C.1 Update the contact page`). Check Git history and number each category independently from 1.
+
+- `A` — Architecture, parser, generator, build tooling and repository structure.
+- `B` — Documentation, guides and project instructions.
+- `C` — Website pages, content, templates, styles and assets.
+
 ## Website editing
 
 Edit `content/`, `template.html` and `static/` as requested. Verify parser support before using new Markdown syntax. Never hand-edit `docs/`.
