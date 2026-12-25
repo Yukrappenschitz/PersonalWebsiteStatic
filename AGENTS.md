@@ -4,9 +4,11 @@ This portfolio uses a custom Python static site generator with its own Markdown-
 
 ## Working agreements
 
+- Never expose sensitive or unapproved personal information.
 - You may stage and commit task-related changes locally. **Never push.** Only the owner pushes to remotes.
-- Keep changes simple. Preserve existing behavior, style, educational comments and unrelated work. Avoid extra files and backups.
-- Discuss new dependencies and major architectural changes first. Never expose sensitive or unapproved personal information.
+- Keep changes clear. Preserve existing behavior, style, educational comments and unrelated work.
+- Avoid unnecessary files and remove temporary files created during the task.
+- Discuss new dependencies and major architectural changes first.
 - Explain what changed, why and how to reproduce it. For significant changes, summarize checks and documentation updates needed.
 
 ## Website editing
