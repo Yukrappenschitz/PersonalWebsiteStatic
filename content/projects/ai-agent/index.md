@@ -18,11 +18,11 @@ Wrote custom tools and my harness handles the model’s requests to use them (to
 ![When I ask what it can do, the agent lists its file tools and explains how it can run Python scripts.](/images/ai-agent/ai-agent-capabilities.png)
 [View the agent’s reply at full size](/images/ai-agent/ai-agent-capabilities.png)
 
-I asked it to fix a bug in `calculator.py`. I didn’t tell it what the bug was or where to find the file.
+I asked it to fix a bug in `calculator.py` without telling it what was wrong or where to find the file.
 
-It found `pkg/calculator.py`, ran the tests and figured out my calculator was giving division higher precedence than multiplication.
+It found `pkg/calculator.py` by asking my harness to list the files. Then it had my harness read the code and run the tests. Turns out my calculator was giving division higher precedence than multiplication.
 
-Once it fixed the bug, it ran the tests again. All nine passed. It even tried a few calculations with both multiplication and division to make sure it got the order right.
+Once the model figured out what to change, my harness wrote the fix to the file and ran the tests again. All nine passed. The agent even tried a few calculations with both multiplication and division to make sure it got the order right.
 
 ![The terminal shows some of the tool calls and the agent’s summary of the fix in pkg/calculator.py, the nine passing tests and the additional checks.](/images/ai-agent/calculator-precedence-fix.png)
 [View the tool calls and calculator fix at full size](/images/ai-agent/calculator-precedence-fix.png)
