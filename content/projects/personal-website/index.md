@@ -22,7 +22,7 @@ Luckily for me, just once. The header, navigation and footer are all in the same
 
 I went with a dark background and mint green links. There’s also a limit to how wide the paragraphs can get so you don’t have to turn your head to finish reading a sentence on a large monitor.
 
-Try pressing Tab a few times. You’ll see an outline around whichever link you’ve landed on. The diagrams and screenshots also have descriptions for anyone using a screen reader.
+Try pressing Tab a few times. You’ll see an outline around whichever link you’ve landed on.
 
 ## Making the website responsive
 
@@ -39,6 +39,6 @@ Even the diagram for this section moves. On a wide screen it’s off to the righ
 
 ## What’s next for the site?
 
-In the meantime, I’ll keep the AI agents busy tweaking the formatting and navigation as I add more projects and write about them.
+As I add more projects and write about them, I’ll keep tweaking the layout and navigation so it’s easy to find what you’re looking for.
 
 [All projects →](/projects/)
