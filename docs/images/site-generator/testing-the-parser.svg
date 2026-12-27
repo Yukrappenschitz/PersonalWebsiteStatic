@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="572" viewBox="0 0 640 572"
+     role="img" aria-labelledby="title description">
+  <title id="title">Testing the Parser</title>
+  <desc id="description">The same word surrounded by double asterisks has two expected results. In a paragraph, the parser wraps Python in bold tags. Inside a fenced code block, it keeps the asterisks as literal text inside pre and code tags.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .code { font-family: "Liberation Mono", monospace; font-size: 26px; fill: #f4f7f6; }
+    .result { font-size: 32px; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
+    .greenPanel { fill: #152b27; stroke: #589b87; stroke-width: 1.5; }
+    .bluePanel { fill: #182733; stroke: #557ba0; stroke-width: 1.5; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+  </style>
+
+  <rect width="640" height="572" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">Testing the Parser</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <!-- Only the code fences change between the two Markdown examples. -->
+  <rect class="panel" x="20" y="80" width="290" height="158" rx="14"/>
+  <rect class="panel" x="330" y="80" width="290" height="158" rx="14"/>
+  <text class="heading mint" x="165" y="120">Paragraph</text>
+  <text class="heading blue" x="475" y="120">Code Block</text>
+  <text class="code" x="165" y="190"><tspan class="mint">**</tspan>Python<tspan class="mint">**</tspan></text>
+  <text class="code blue" x="420" y="166">```</text>
+  <text class="code" x="475" y="190"><tspan class="blue">**</tspan>Python<tspan class="blue">**</tspan></text>
+  <text class="code blue" x="420" y="225">```</text>
+
+  <path class="line" d="M165 238v56m-8-8 8 8 8-8"/>
+  <path class="line signal" d="M475 238v56m-8-8 8 8 8-8"/>
+  <text class="heading" x="320" y="278">Expected HTML</text>
+
+  <!-- Show the tags for each block, without the surrounding page. -->
+  <rect class="greenPanel" x="20" y="300" width="290" height="126" rx="14"/>
+  <rect class="bluePanel" x="330" y="300" width="290" height="126" rx="14"/>
+  <text class="code" x="165" y="338">&lt;p&gt;</text>
+  <text class="code" x="165" y="372"><tspan class="mint">&lt;b&gt;</tspan>Python<tspan class="mint">&lt;/b&gt;</tspan></text>
+  <text class="code" x="165" y="406">&lt;/p&gt;</text>
+  <text class="code" x="475" y="338">&lt;pre&gt;&lt;code&gt;</text>
+  <text class="code" x="475" y="372"><tspan class="blue">**</tspan>Python<tspan class="blue">**</tspan></text>
+  <text class="code" x="475" y="406">&lt;/code&gt;&lt;/pre&gt;</text>
+
+  <path class="line" d="M165 426v56m-8-8 8 8 8-8"/>
+  <path class="line signal" d="M475 426v56m-8-8 8 8 8-8"/>
+  <text class="heading" x="320" y="466">Browser Output</text>
+
+  <rect class="panel" x="20" y="488" width="290" height="64" rx="14"/>
+  <rect class="panel" x="330" y="488" width="290" height="64" rx="14"/>
+  <text class="heading result" x="165" y="531">Python</text>
+  <text class="code result" x="475" y="531">**Python**</text>
+</svg>

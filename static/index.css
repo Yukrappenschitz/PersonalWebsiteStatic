@@ -94,12 +94,16 @@ h1:has(+ p > img[src$="/generator-overview.svg"]) {
 h1:has(+ p > img[src$="/portfolio-overview.svg"]) {
   --card-diagram: url("images/home/personal-website.svg");
 }
+h1:has(+ p > img[src$="/asteroids-overview.svg"]) {
+  --card-diagram: url("images/home/asteroids.svg");
+}
 
 h1:has(+ p > img:is(
   [src$="/home-server-overview.svg"],
   [src$="/ai-agent-overview.svg"],
   [src$="/generator-overview.svg"],
-  [src$="/portfolio-overview.svg"]
+  [src$="/portfolio-overview.svg"],
+  [src$="/asteroids-overview.svg"]
 )) {
   display: flex;
   flex-direction: column;
@@ -220,8 +224,15 @@ img[src*="/images/"][src$="/home-server-overview.svg"] {
   max-width: min(100%, 576px);
 }
 
+/* The 1282 × 753 capture has 32px above the game and 1px on the other sides.
+   Keep the original capture available through the full-size link. */
 img[src$="/images/asteroids/asteroids-ship-firing.png"] {
-  max-width: min(100%, 640px);
+  width: 100%;
+  aspect-ratio: 1282 / 720;
+  object-fit: cover;
+  object-position: center calc(100% * 32 / 33);
+  border: none;
+  clip-path: inset(0 calc(100% / 1282) round 0.75rem);
 }
 
 p > img[src*="/images/"] + a {
@@ -248,6 +259,7 @@ img[src$="/images/home/chip-to-apps.svg"] {
   img[src$="/images/home/chip-to-apps.svg"] { margin-top: 0; }
 
   p:has(> img[src*="/images/home-server/"]),
+  p:has(> img[src*="/images/asteroids/"]),
   p:has(> img[src*="/images/ai-agent/"][src$=".svg"]),
   p:has(> img[src*="/images/site-generator/"][src$=".svg"]),
   p:has(> img[src*="/images/personal-website/"][src$=".svg"]) {
@@ -283,8 +295,8 @@ img[src$="/images/home/chip-to-apps.svg"] {
   /* Keep wide terminal screenshots clear of the overview. */
   p:has(> img[src*="/images/"]) { clear: both; }
 
-  /* The shorter introductions leave room for the screenshot beside the diagram. */
-  p:has(> img:is([src*="/images/bookbot/"], [src*="/images/asteroids/"])[src$=".png"]) {
+  /* BookBot’s short introduction leaves room for the screenshot beside the diagram. */
+  p:has(> img[src*="/images/bookbot/"][src$=".png"]) {
     clear: none;
     display: flow-root;
   }

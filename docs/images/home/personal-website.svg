@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="154" viewBox="0 0 360 154"
+     role="img" aria-labelledby="title description">
+  <title id="title">Personal Website and Portfolio</title>
+  <desc id="description">The server, coding agent and generator cards sit side by side on a desktop and stack in the same order on a phone.</desc>
+  <style>
+    text { font: bold 20px Arial, "Liberation Sans", sans-serif; text-anchor: middle; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #9ccaff; }
+  </style>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1" fill="#2a383c"/>
+    </pattern>
+    <path id="server" d="M-11-9h22v7h-22zM-11 2h22v7h-22zM5-5.5h1M5 5.5h1"/>
+    <path id="terminal" d="M-10-7l7 7-7 7M1 7h10"/>
+    <path id="html" d="M-7-6l-6 6 6 6M7-6l6 6-6 6M3-9l-6 18"/>
+  </defs>
+  <rect width="360" height="154" fill="#101417"/>
+  <rect width="360" height="116" fill="url(#dots)"/>
+
+  <!-- The same three icons appear in reading order on both screens. -->
+  <rect x="16" y="15" width="184" height="90" rx="10" fill="#171e22" stroke="#78e6bf" stroke-width="2.6"/>
+  <path d="M16 36h184" stroke="#589b87" stroke-width="2"/>
+  <g fill="#78e6bf">
+    <circle cx="30" cy="26" r="3"/>
+    <circle cx="41" cy="26" r="3"/>
+    <circle cx="52" cy="26" r="3"/>
+  </g>
+  <g fill="#152b27" stroke="#589b87" stroke-width="1.5">
+    <rect x="26" y="46" width="48" height="49" rx="6"/>
+    <rect x="84" y="46" width="48" height="49" rx="6"/>
+    <rect x="142" y="46" width="48" height="49" rx="6"/>
+  </g>
+  <g class="line">
+    <use href="#server" x="50" y="64"/>
+    <use href="#terminal" x="108" y="64"/>
+    <use href="#html" x="166" y="64"/>
+    <path d="M37 85h26m32 0h26m32 0h26M213 60h34m-7-7 7 7-7 7m-20-14-7 7 7 7"/>
+  </g>
+
+  <rect x="260" y="6" width="76" height="108" rx="12" fill="#182733" stroke="#9ccaff" stroke-width="2.6"/>
+  <g class="line blue">
+    <path d="M290 14h16m-16 92h16M303 31h21m-21 29h21m-21 29h21"/>
+    <use href="#server" transform="translate(282 31) scale(.79)"/>
+    <use href="#terminal" transform="translate(282 60) scale(.79)"/>
+    <use href="#html" transform="translate(282 89) scale(.79)"/>
+  </g>
+  <path d="M268 45h60m-60 29h60" stroke="#557ba0" stroke-width="1.5"/>
+  <text x="108" y="140" fill="#78e6bf">Desktop</text>
+  <text x="298" y="140" fill="#9ccaff">Mobile</text>
+</svg>

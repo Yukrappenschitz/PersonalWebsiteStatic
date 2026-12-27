@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="493" viewBox="0 0 640 493"
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="562" viewBox="0 0 640 562"
      role="img" aria-labelledby="title description">
-  <title id="title">How I built this website</title>
-  <desc id="description">I built a Markdown parser and a static site generator in Python. My parser converts what I write into HTML. My generator puts the pages together using my template and CSS. GitHub Pages hosts the portfolio you’re reading.</desc>
+  <title id="title">How This Website Is Built</title>
+  <desc id="description">Markdown supplies the page content, HTML defines the shared layout and CSS styles it. My Python generator builds the portfolio, including its stylesheet, for GitHub Pages. The first three project cards show the home server, coding agent and site generator.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
     .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
     .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
-    .label { font-size: 21px; font-weight: bold; letter-spacing: 0.6px; }
     .mint { fill: #78e6bf; }
     .blue { fill: #9ccaff; }
     .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
@@ -16,52 +15,60 @@
     .signal { stroke: #9ccaff; }
   </style>
 
-  <rect width="640" height="493" rx="20" fill="#101417"/>
-  <text class="title" x="22" y="49">How I built this website</text>
+  <rect width="640" height="562" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">How This Website Is Built</text>
   <g class="line">
     <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
     <circle cx="611" cy="26" r="5"/>
     <circle cx="611" cy="54" r="5"/>
   </g>
 
-  <rect class="panel" x="20" y="78" width="600" height="192" rx="16"/>
-  <text class="heading" x="320" y="117">Two tools I wrote in Python</text>
-  <rect class="greenPanel" x="36" y="137" width="260" height="115" rx="12"/>
-  <text class="heading mint" x="166" y="180">Markdown parser</text>
-  <text x="166" y="222">Turns text into HTML</text>
-  <path class="line" d="M305 195h29m-8-8 8 8-8 8"/>
-  <rect class="bluePanel" x="344" y="137" width="260" height="115" rx="12"/>
-  <text class="heading blue" x="474" y="175">Static site</text>
-  <text class="heading blue" x="474" y="204">generator</text>
-  <text x="474" y="235">Builds the pages</text>
-
-  <!-- The result is the portfolio itself. -->
-  <path class="line signal" d="M474 252v23q0 12-12 12H332q-12 0-12 12v7m-8-8 8 8 8-8"/>
-  <rect class="panel" x="20" y="311" width="600" height="162" rx="15"/>
-  <path d="M21 361h598" stroke="#43545c" stroke-width="2"/>
-  <g class="mint">
-    <circle cx="44" cy="336" r="5"/>
-    <circle cx="62" cy="336" r="5"/>
-    <circle cx="80" cy="336" r="5"/>
-  </g>
-  <text class="label" x="337" y="344">Hosted on GitHub Pages</text>
-  <text class="heading" x="147" y="410">My portfolio</text>
-  <text class="mint" x="147" y="444">HTML + CSS</text>
-
-  <!-- Miniature project cards for the server, agent and game. -->
-  <g class="greenPanel">
-    <rect x="272" y="378" width="98" height="78" rx="10"/>
-    <rect x="388" y="378" width="98" height="78" rx="10"/>
-    <rect x="504" y="378" width="98" height="78" rx="10"/>
+  <!-- Page content, shared template and stylesheet. -->
+  <g class="panel">
+    <rect x="20" y="80" width="188" height="140" rx="14"/>
+    <rect x="226" y="80" width="188" height="140" rx="14"/>
+    <rect x="432" y="80" width="188" height="140" rx="14"/>
   </g>
   <g class="line">
-    <rect x="297" y="397" width="48" height="16" rx="3"/>
-    <rect x="297" y="420" width="48" height="16" rx="3"/>
-    <path d="M305 405h9m20 0h2m-31 23h9m20 0h2"/>
-    <rect x="410" y="396" width="54" height="42" rx="4"/>
-    <path d="m420 407 10 10-10 10m18 0h13"/>
-    <path d="m529 436 13-34 13 34z"/>
-    <circle cx="574" cy="406" r="11"/>
-    <circle cx="577" cy="432" r="5"/>
+    <path d="M98 98h22l10 10v31H98zM120 98v10h10m-24 9h16m-16 10h11"/>
+    <path d="M309 107l-13 12 13 12m22-24 13 12-13 12m-6-30-10 36"/>
+    <rect x="504" y="100" width="44" height="38" rx="4"/>
+    <path d="M504 112h44m-28 0v26"/>
+    <path d="M114 220v12q0 8 8 8h134v14m-7-7 7 7 7-7M320 220v34m-7-7 7 7 7-7M526 220v12q0 8-8 8H384v14m-7-7 7 7 7-7"/>
+  </g>
+  <text class="heading mint" x="114" y="172">Markdown</text>
+  <text x="114" y="203">Content</text>
+  <text class="heading mint" x="320" y="172">HTML</text>
+  <text x="320" y="203">Structure</text>
+  <text class="heading mint" x="526" y="172">CSS</text>
+  <text x="526" y="203">Layout &amp; Style</text>
+
+  <rect class="greenPanel" x="104" y="260" width="432" height="60" rx="14"/>
+  <text class="heading" x="320" y="299">My Python Static Site Generator</text>
+  <path class="line signal" d="M320 320v32m-8-8 8 8 8-8"/>
+
+  <!-- The first row of the Projects page. -->
+  <rect class="panel" x="20" y="358" width="600" height="184" rx="15"/>
+  <path d="M20 408h600" stroke="#43545c" stroke-width="2"/>
+  <g class="blue">
+    <circle cx="44" cy="383" r="5"/>
+    <circle cx="62" cy="383" r="5"/>
+    <circle cx="80" cy="383" r="5"/>
+  </g>
+  <text class="heading blue" x="320" y="392">Hosted on GitHub Pages</text>
+  <text class="heading" x="104" y="444">Projects</text>
+  <path d="M286 435h311" stroke="#78e6bf" stroke-width="8" stroke-linecap="round" stroke-dasharray="36 19"/>
+  <g class="bluePanel">
+    <rect x="42" y="460" width="172" height="64" rx="10"/>
+    <rect x="234" y="460" width="172" height="64" rx="10"/>
+    <rect x="426" y="460" width="172" height="64" rx="10"/>
+  </g>
+  <g class="line signal">
+    <rect x="105" y="474" width="46" height="14" rx="3"/>
+    <rect x="105" y="496" width="46" height="14" rx="3"/>
+    <path d="M114 481h7m20 0h1m-28 22h7m20 0h1"/>
+    <rect x="295" y="473" width="50" height="38" rx="4"/>
+    <path d="m305 484 8 8-8 8m15 0h13"/>
+    <path d="M501 481l-13 11 13 11m22-22 13 11-13 11m-6-28-10 34"/>
   </g>
 </svg>

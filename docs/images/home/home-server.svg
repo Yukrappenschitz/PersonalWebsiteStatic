@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="154" viewBox="0 0 360 154"
+     role="img" aria-labelledby="title description">
+  <title id="title">Home Server</title>
+  <desc id="description">My devices connect to my Proxmox server for backups and services.</desc>
+  <style>
+    text { font: bold 19px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 2.8; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #9ccaff; }
+  </style>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1" fill="#2a383c"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="154" fill="#101417"/>
+  <rect width="360" height="108" fill="url(#dots)"/>
+  <g transform="translate(0 -10)">
+    <path d="M0 74h12l10-10h18m280 0h18l10-10h12" stroke="#386058" stroke-width="2" fill="none"/>
+    <rect x="24" y="29" width="70" height="70" rx="16" fill="#182733" stroke="#557ba0"/>
+    <rect x="140" y="24" width="80" height="80" rx="18" fill="#152b27" stroke="#589b87" stroke-width="2"/>
+    <rect x="259" y="29" width="70" height="70" rx="16" fill="#182733" stroke="#557ba0"/>
+    <g class="line">
+      <!-- Laptop and phone, server, encrypted cloud backup -->
+      <path class="blue" d="M39 72V49h34v8M61 72H35l4 6h22"/>
+      <rect class="blue" x="66" y="61" width="15" height="23" rx="3"/>
+      <path d="M102 64h30m-24-6-6 6 6 6m18-12 6 6-6 6M228 64h23m-6-6 6 6-6 6"/>
+      <rect x="155" y="43" width="50" height="18" rx="4"/>
+      <rect x="155" y="67" width="50" height="18" rx="4"/>
+      <path d="M163 52h11m20 0h2m-33 24h11m20 0h2"/>
+      <path class="blue" transform="translate(-7 0)" d="M286 70a10 10 0 0 1 0-20 15 15 0 0 1 28 1 10 10 0 0 1 2 19M295 68v-4a6 6 0 0 1 12 0v4m-6 6v3"/>
+      <rect class="blue" x="284" y="68" width="20" height="15" rx="3"/>
+    </g>
+  </g>
+  <text x="59" y="126">Devices</text>
+  <text x="180" y="116" style="fill:#78e6bf">Proxmox<tspan x="180" dy="21">Server</tspan></text>
+  <text x="294" y="116">Backups<tspan x="294" dy="21">and Services</tspan></text>
+</svg>

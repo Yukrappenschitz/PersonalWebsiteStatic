@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336"
+     role="img" aria-labelledby="title description">
+  <title id="title">What the File Tools Can See</title>
+  <desc id="description">For this run, I restricted the file tools to a working directory containing scratchpad for code.py and scratchpad for writing.txt. The calculator project, including pkg/calculator.py, was outside that directory.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .label { font-size: 21px; font-weight: bold; letter-spacing: 0.6px; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+    .entries text { text-anchor: start; }
+  </style>
+
+  <rect width="640" height="336" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">What the File Tools Can See</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <!-- Only the directory on the left was available to the file tools. -->
+  <rect x="20" y="80" width="330" height="236" rx="14" fill="#152b27" stroke="#589b87" stroke-width="1.5"/>
+  <rect x="370" y="80" width="250" height="236" rx="14" fill="#182733" stroke="#557ba0" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <g class="line">
+    <path d="M48 135v-30h15l6 7h22v23zM48 118h43"/>
+    <path d="M42 198v78h16m-16-46h16"/>
+  </g>
+  <g class="line signal">
+    <path d="M392 135v-30h15l6 7h22v23zM392 118h43"/>
+    <path d="M394 198v32h16M436 250v26h16"/>
+  </g>
+  <text class="label mint" x="208" y="129">VISIBLE</text>
+  <text class="label blue" x="523" y="129">NOT VISIBLE</text>
+  <text class="heading" x="185" y="177">Working Directory</text>
+  <text class="heading" x="495" y="177">Calculator Project</text>
+  <g class="entries">
+    <text x="68" y="238">scratchpad for code.py</text>
+    <text x="68" y="284">scratchpad for writing.txt</text>
+    <text x="422" y="238">pkg/</text>
+    <text x="464" y="284">calculator.py</text>
+  </g>
+</svg>

@@ -80,10 +80,91 @@ h3 { margin: 2rem 0 0; color: var(--mint); font-size: 1.15rem; }
 h3 + p { margin-top: 0.5rem; }
 b { color: var(--heading); }
 
+/* Reuse the card artwork beside the title. The detailed overview below
+   already describes the project for screen readers. */
+h1:has(+ p > img[src$="/home-server-overview.svg"]) {
+  --card-diagram: url("images/home/home-server.svg");
+}
+h1:has(+ p > img[src$="/ai-agent-overview.svg"]) {
+  --card-diagram: url("images/home/ai-agent.svg");
+}
+h1:has(+ p > img[src$="/generator-overview.svg"]) {
+  --card-diagram: url("images/home/site-generator.svg");
+}
+h1:has(+ p > img[src$="/portfolio-overview.svg"]) {
+  --card-diagram: url("images/home/personal-website.svg");
+}
+
+h1:has(+ p > img:is(
+  [src$="/home-server-overview.svg"],
+  [src$="/ai-agent-overview.svg"],
+  [src$="/generator-overview.svg"],
+  [src$="/portfolio-overview.svg"]
+)) {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-wrap: balance;
+
+  &::after {
+    content: "";
+    width: min(100%, 20rem);
+    aspect-ratio: 360 / 154;
+    flex-shrink: 0;
+    background: var(--card-diagram) center / contain no-repeat;
+  }
+
+  @media (min-width: 44rem) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4%;
+
+    &::after { width: min(38%, 20rem); }
+  }
+}
+
+/* Give each repository link its own line beside the generator overview. */
+p:has(> a[href$="/StaticSiteGenerator"] + a) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
 /* Keep the homepage introduction compact above the project cards. */
 main:has(img[src$="/chip.svg"]) { margin-top: 1rem; }
-p:first-child { max-width: none; margin: 0; }
-img[src$="/chip.svg"] { float: right; width: min(33%, 18rem); margin: 0 0 1rem 4%; }
+p:first-child:has(> img[src$="/images/memes/matrix-pooh.jpg"]) { max-width: none; margin: 0; }
+img[src$="/chip.svg"], img[src$="/images/memes/horse-smirk.jpg"] {
+  float: left;
+  margin: 0 3% 0.5rem 0;
+}
+img[src$="/chip.svg"] { width: min(14%, 9rem); }
+/* Keep the horse’s face in view without the wide bars on either side. */
+img[src$="/images/memes/horse-smirk.jpg"] {
+  width: min(16%, 10.5rem);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+/* Keep the second intro paragraph aligned past the bottom of the horse. */
+main:has(img[src$="/images/memes/horse-smirk.jpg"]) h1 + p + p {
+  display: flow-root;
+}
+/* Stack Pooh and the kitten along one edge of the introduction. */
+img[src$="/images/memes/matrix-pooh.jpg"],
+img[src$="/images/memes/kitten-on-demon-throne.jpg"] {
+  float: right;
+  clear: right;
+  margin-left: 3%;
+}
+img[src$="/images/memes/matrix-pooh.jpg"] {
+  width: min(26%, 13.5rem);
+  margin-bottom: 0.75rem;
+}
+img[src$="/images/memes/kitten-on-demon-throne.jpg"] {
+  width: min(23%, 12rem);
+}
+main:has(img[src$="/images/memes/horse-smirk.jpg"]) h1 + p + p + p { clear: left; }
 p:first-child + h1 {
   font-size: clamp(1.875rem, 3vw, 2.25rem);
   margin-bottom: 0.5rem;
@@ -100,12 +181,12 @@ main:has(img[src$="/chip.svg"]) h2 {
   font-size: 1.4rem;
 }
 main:has(img[src$="/chip.svg"]) h2:first-of-type {
-  clear: none;
   margin-top: 1rem;
 }
 
 /* Keep the homepage buttons together when there’s room for both. */
 main:has(img[src$="/chip.svg"]) p:has(> a[href$="/about/"] + a[href$="/skills/"]) {
+  clear: both;
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 1.5rem;
@@ -143,20 +224,42 @@ img[src$="/images/asteroids/asteroids-ship-firing.png"] {
   max-width: min(100%, 640px);
 }
 
-img[src*="/images/"] + a {
+p > img[src*="/images/"] + a {
   display: inline-block;
   margin-top: 0.5rem;
   font-size: 1rem;
 }
 
-/* Keep all three Home Server diagrams beside their text even in narrower windows. */
+/* Stack the Future Goal diagram above the text on phones. */
+img[src$="/images/home/chip-to-apps.svg"] {
+  width: min(100%, 18rem);
+  margin: 1rem auto;
+}
+
+/* Keep project diagrams beside their text in narrower windows. */
 @media (min-width: 44rem) {
-  p:has(> img[src*="/images/home-server/"]) {
+  main:has(img[src$="/chip.svg"]) p:has(> img[src$="/images/home/chip-to-apps.svg"]) {
+    float: right;
+    clear: right;
+    width: clamp(15rem, 34%, 18rem);
+    margin: 0 0 0 4%;
+  }
+
+  img[src$="/images/home/chip-to-apps.svg"] { margin-top: 0; }
+
+  p:has(> img[src*="/images/home-server/"]),
+  p:has(> img[src*="/images/ai-agent/"][src$=".svg"]),
+  p:has(> img[src*="/images/site-generator/"][src$=".svg"]),
+  p:has(> img[src*="/images/personal-website/"][src$=".svg"]) {
     float: right;
     clear: both;
     width: min(46%, 480px);
     margin: 0 0 1.5rem 4%;
   }
+
+  /* Keep terminal output below the diagrams at tablet widths too. */
+  p:has(> img[src*="/images/ai-agent/"][src$=".png"]),
+  p:has(> img[src*="/images/site-generator/"][src$=".png"]) { clear: both; }
 
   /* Let the NAS and restore sections wrap beside the preceding diagram.
      Sections with their own diagram and the final section start below it. */
@@ -205,7 +308,13 @@ li {
   font-size: 1rem;
 }
 
-li a:first-child {
+/* Project cards can start with a diagram before the project link. */
+li > img[src*="/images/home/"] {
+  width: min(100%, 22rem);
+  margin: 0 auto 1rem;
+}
+
+li > a:first-of-type {
   display: block;
   font-size: 1.16rem;
   font-weight: 650;
@@ -214,7 +323,7 @@ li a:first-child {
   text-decoration: none;
 }
 
-li a:first-child::after { content: " →"; }
+li > a:first-of-type::after { content: " →"; }
 li a:hover { text-decoration: underline; }
 li:focus-within { border-color: var(--mint); }
 
@@ -273,6 +382,9 @@ li:has(> b:first-child) {
   li:has(> b:first-child) { grid-template-columns: 1fr; gap: 0; }
   header a { padding-inline: 0.65rem; }
   img[src$="/chip.svg"] { display: none; }
+  img[src$="/images/memes/horse-smirk.jpg"] { width: 18%; }
+  img[src$="/images/memes/matrix-pooh.jpg"],
+  img[src$="/images/memes/kitten-on-demon-throne.jpg"] { width: min(27%, 6rem); }
   body { font-size: 1rem; }
   footer { gap: 0.5rem; font-size: 0.85rem; }
 }

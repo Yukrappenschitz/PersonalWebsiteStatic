@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="596" viewBox="0 0 640 596"
+     role="img" aria-labelledby="title description">
+  <title id="title">Three Objects, One Hit Test</title>
+  <desc id="description">CircleShape inherits from pygame.sprite.Sprite and provides position, velocity, radius and collision detection. Player, Shot and Asteroid inherit from CircleShape and implement their own update and draw methods.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .code { font-family: "Liberation Mono", monospace; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
+    .greenPanel { fill: #152b27; stroke: #589b87; stroke-width: 1.5; }
+    .bluePanel { fill: #182733; stroke: #557ba0; stroke-width: 1.5; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+  </style>
+
+  <rect width="640" height="596" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">Three Objects, One Hit Test</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <!-- Follow the inheritance tree from the base class down to the game objects. -->
+  <rect class="panel" x="120" y="80" width="400" height="60" rx="12"/>
+  <text class="code" x="320" y="118">pygame.sprite.Sprite</text>
+  <path class="line" d="M320 140v38"/>
+  <rect class="greenPanel" x="50" y="178" width="540" height="154" rx="14"/>
+  <text class="heading mint code" x="320" y="218">CircleShape</text>
+  <text x="320" y="256">Position, Velocity and Radius</text>
+  <path d="M72 276h496" stroke="#589b87" stroke-width="1.5"/>
+  <text class="code mint" x="320" y="312">collides_with(other)</text>
+
+  <path class="line signal" d="M320 332v62M110 394v-21q0-10 10-10h400q10 0 10 10v21"/>
+  <circle cx="320" cy="363" r="5" class="blue"/>
+  <g class="bluePanel">
+    <rect x="20" y="394" width="180" height="116" rx="14"/>
+    <rect x="230" y="394" width="180" height="116" rx="14"/>
+    <rect x="440" y="394" width="180" height="116" rx="14"/>
+  </g>
+  <g class="line signal">
+    <path d="M90 414l54 18-54 18z"/>
+    <circle cx="320" cy="432" r="6"/>
+    <circle cx="530" cy="432" r="24"/>
+  </g>
+  <text class="heading blue code" x="110" y="489">Player</text>
+  <text class="heading blue code" x="320" y="489">Shot</text>
+  <text class="heading blue code" x="530" y="489">Asteroid</text>
+  <text x="320" y="560">Each class has its own <tspan class="code">update()</tspan> and <tspan class="code">draw()</tspan>.</text>
+</svg>
