@@ -14,13 +14,15 @@ I’d like to remake the game in 3D using Godot and learn GDScript and C++ along
 ![A triangular ship firing between circular asteroids of different sizes on a black background.](/images/asteroids/asteroids-ship-firing.png)
 [View the game screenshot at full size](/images/asteroids/asteroids-ship-firing.png)
 
-Say I hold down W for a second. How far should the ship go?
+Each time around the game loop, I check for events like closing the window. The game then checks which keys you’re holding down and updates the positions of the ship, bullets and asteroids.
 
-I’ve set the ship’s speed to 200 pixels per second. If I moved it a fixed distance every frame, I’d be able to cut its speed in half just by dropping the frame rate from 60 to 30 FPS.
+Once I’ve drawn everything in its new position, I check whether you’ve hit an asteroid with a bullet or, somewhat less conveniently, with your ship. If you’re still alive, Pygame displays the frame and the loop starts all over again.
 
-So I multiply the speed by the time in seconds it took to run through the previous frame (delta time). At 60 FPS, that works out to about 3.3 pixels per frame. At 30 FPS, it’s about 6.7. Either way, I get roughly 200 pixels out of it.
+So how far does the ship move each time around the loop?
 
-Each time around the loop, I check for events like closing the window, update the game objects and draw them. Then I check for collisions before displaying the frame.
+I’ve set its speed to 200 pixels per second. The `dt` you’ll see in my code stands for delta time, the time in seconds it took to complete the previous frame. Multiply the two and you get the distance the ship should move.
+
+At 60 frames per second, the ship moves about 3.3 pixels per frame. Drop that to 30 and it moves twice as far each frame. Either way, if I hold down W for a second, the ship travels roughly 200 pixels.
 
 ## How I organized the game objects
 
