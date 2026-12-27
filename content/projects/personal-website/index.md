@@ -9,9 +9,9 @@ I wrote my own [static site generator](/projects/site-generator/) and Markdown p
 
 For matters of desktop and mobile design, I consult my tribunal of AI agents, presided over by First Regent Gemini the Grim, Field Marshal Claude the Capricious and King Codex the Calculating. Qwen the Quick-Witted serves as court jester.
 
-I check the results and occasionally overrule the tribunal. They till, harvest and work the CSS fields whilst I rule with an iron fist.
+I check the results and occasionally overrule the tribunal. They till, harvest and work the CSS fields whilst I rule over with an iron fist.
 
-Prickly about their foibles. A little trepidation, I find, keeps the council acting in my best interests.
+Prickly about their minute foibles. A little trepidation, I find, keeps the council acting in my best interests for this counsel's loyalty is as clandestine as a slithering spy and as fickle as their boolean hearts desire.
 
 Eventually, I’d like to turn this into a dynamic website.
 
