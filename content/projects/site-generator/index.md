@@ -12,7 +12,7 @@ I’d like to improve how the parser handles code blocks and add support for nes
 [View the generator on GitHub](https://github.com/Yukrappenschitz/StaticSiteGenerator)
 [View this website’s source on GitHub](https://github.com/Yukrappenschitz/PersonalWebsiteStatic)
 
-## The Parser
+## Parser and Generator
 
 ![The Projects list branches into list items. This one contains a diagram, a project link, a description and a GitHub link. CSS turns the list item into a card.](/images/site-generator/project-card-tree.svg)
 [View the project card diagram at full size](/images/site-generator/project-card-tree.svg)
