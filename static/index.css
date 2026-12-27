@@ -118,8 +118,17 @@ h1:has(+ p > img:is([src$="/home-server-overview.svg"], [src$="/ai-agent-overvie
 
 /* Keep the homepage introduction compact above the project cards. */
 main:has(img[src$="/chip.svg"]) { margin-top: 1rem; }
-p:first-child:has(> img[src$="/chip.svg"]) { max-width: none; margin: 0; }
-img[src$="/chip.svg"] { float: left; width: min(14%, 9rem); margin: 0 3% 0.5rem 0; }
+p:first-child:has(> img[src$="/images/memes/matrix-pooh.jpg"]) { max-width: none; margin: 0; }
+img[src$="/chip.svg"], img[src$="/images/memes/horse-smirk.jpg"] {
+  float: left;
+  width: min(14%, 9rem);
+  margin: 0 3% 0.5rem 0;
+}
+/* Keep the horse’s face in view without the wide bars on either side. */
+img[src$="/images/memes/horse-smirk.jpg"] {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
 img[src$="/images/memes/matrix-pooh.jpg"] {
   float: right;
   width: min(32%, 21rem);
@@ -141,7 +150,6 @@ main:has(img[src$="/chip.svg"]) h2 {
   font-size: 1.4rem;
 }
 main:has(img[src$="/chip.svg"]) h2:first-of-type {
-  clear: none;
   margin-top: 1rem;
 }
 
@@ -340,6 +348,7 @@ li:has(> b:first-child) {
   li:has(> b:first-child) { grid-template-columns: 1fr; gap: 0; }
   header a { padding-inline: 0.65rem; }
   img[src$="/chip.svg"] { display: none; }
+  img[src$="/images/memes/horse-smirk.jpg"] { width: 18%; }
   img[src$="/images/memes/matrix-pooh.jpg"] { width: min(30%, 7rem); }
   body { font-size: 1rem; }
   footer { gap: 0.5rem; font-size: 0.85rem; }
