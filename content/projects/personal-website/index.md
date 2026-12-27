@@ -39,6 +39,8 @@ Even the diagram for this section moves. On a wide screen it’s off to the righ
 
 ## What’s next for the site?
 
-As I add more projects and write about them, I’ll keep tweaking the layout and navigation so it’s easy to find what you’re looking for.
+I’ll add more projects to the site as I work on them and update the write-ups as I make progress.
+
+I’ll also keep tweaking the layout and navigation so it’s easy to find what you’re looking for.
 
 [All projects →](/projects/)
