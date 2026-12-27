@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="534" viewBox="0 0 640 534"
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="616" viewBox="0 0 640 616"
      role="img" aria-labelledby="title description">
-  <title id="title">From Markdown to a website</title>
-  <desc id="description">My Python parser converts a Markdown paragraph to HTML, making the word Python bold. My generator places the HTML in a page template. I wrote unit tests for the output and shell scripts for local builds and GitHub Pages.</desc>
+  <title id="title">From Markdown to a Website</title>
+  <desc id="description">My Python parser replaces the double asterisks around Python with bold tags. My generator puts the HTML into a template and the browser displays “Built in Python.” with Python in bold. Unit tests check the HTML. Shell scripts build the site locally or for GitHub Pages.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
     .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
@@ -14,40 +14,47 @@
     .bluePanel { fill: #182733; stroke: #557ba0; stroke-width: 1.5; }
     .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
     .signal { stroke: #9ccaff; }
-    .code { font-family: "Liberation Mono", monospace; font-size: 24px; fill: #f4f7f6; }
+    .code { font-family: "Liberation Mono", monospace; font-size: 26px; fill: #f4f7f6; }
+    .result { font-size: 32px; }
   </style>
 
-  <rect width="640" height="534" rx="20" fill="#101417"/>
-  <text class="title" x="22" y="49">From Markdown to a website</text>
+  <rect width="640" height="616" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">From Markdown to a Website</text>
   <g class="line">
     <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
     <circle cx="611" cy="26" r="5"/>
     <circle cx="611" cy="54" r="5"/>
   </g>
 
-  <!-- The same sentence before and after parsing. -->
-  <rect class="panel" x="20" y="78" width="600" height="100" rx="14"/>
-  <text class="label mint" x="320" y="115">MARKDOWN</text>
-  <text class="code" x="320" y="154">Built in **Python**.</text>
+  <!-- Highlight the Markdown delimiters and the tags that replace them. -->
+  <rect class="panel" x="20" y="78" width="600" height="94" rx="14"/>
+  <text class="label mint" x="320" y="112">MARKDOWN</text>
+  <text class="code" x="320" y="150">Built in <tspan class="mint">**</tspan>Python<tspan class="mint">**</tspan>.</text>
 
-  <path class="line" d="M74 178v62m-9-9 9 9 9-9m492-53v62m-9-9 9 9 9-9"/>
-  <text class="heading" x="320" y="220">My Python parser</text>
+  <path class="line" d="M74 172v50m-8-8 8 8 8-8M566 172v50m-8-8 8 8 8-8"/>
+  <text class="heading" x="320" y="209">My Python Parser</text>
 
-  <rect class="greenPanel" x="20" y="245" width="600" height="100" rx="14"/>
-  <text class="label mint" x="320" y="282">HTML</text>
-  <text class="code" x="320" y="321">&lt;p&gt;Built in &lt;b&gt;Python&lt;/b&gt;.&lt;/p&gt;</text>
-  <text x="320" y="384">My generator puts the HTML into a page template.</text>
+  <rect class="panel" x="20" y="228" width="600" height="94" rx="14"/>
+  <text class="label mint" x="320" y="262">HTML</text>
+  <text class="code" x="320" y="300">&lt;p&gt;Built in <tspan class="mint">&lt;b&gt;</tspan>Python<tspan class="mint">&lt;/b&gt;</tspan>.&lt;/p&gt;</text>
 
-  <rect class="bluePanel" x="20" y="409" width="290" height="105" rx="14"/>
-  <rect class="bluePanel" x="330" y="409" width="290" height="105" rx="14"/>
+  <path class="line" d="M74 322v50m-8-8 8 8 8-8M566 322v50m-8-8 8 8 8-8"/>
+  <text class="heading" x="320" y="359">My Generator Fills the Template</text>
+
+  <rect class="greenPanel" x="20" y="378" width="600" height="100" rx="14"/>
+  <text class="label mint" x="320" y="412">BROWSER OUTPUT</text>
+  <text class="result" x="320" y="455">Built in <tspan font-weight="bold" fill="#f4f7f6">Python</tspan>.</text>
+
+  <rect class="bluePanel" x="20" y="498" width="290" height="98" rx="14"/>
+  <rect class="bluePanel" x="330" y="498" width="290" height="98" rx="14"/>
   <g class="line signal">
-    <circle cx="83" cy="444" r="14"/>
-    <path d="m76 444 5 5 9-10"/>
-    <rect x="364" y="431" width="34" height="26" rx="3"/>
-    <path d="m371 438 6 6-6 6m12 0h7"/>
+    <circle cx="77" cy="531" r="14"/>
+    <path d="m70 531 5 5 9-10"/>
+    <rect x="364" y="518" width="34" height="26" rx="3"/>
+    <path d="m371 525 6 6-6 6m12 0h7"/>
   </g>
-  <text class="heading blue" x="181" y="453">Unit tests</text>
-  <text x="165" y="491">Check the HTML</text>
-  <text class="heading blue" x="499" y="453">Build scripts</text>
-  <text x="475" y="491">Local or GitHub Pages</text>
+  <text class="heading blue" x="184" y="540">Unit Tests</text>
+  <text x="165" y="576">Check the HTML</text>
+  <text class="heading blue" x="499" y="540">Build Scripts</text>
+  <text x="475" y="576">Local or GitHub Pages</text>
 </svg>

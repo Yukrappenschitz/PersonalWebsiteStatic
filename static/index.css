@@ -220,7 +220,7 @@ img[src$="/images/home/chip-to-apps.svg"] {
   margin: 1rem auto;
 }
 
-/* Keep the Home Server and AI agent diagrams beside their text in narrower windows. */
+/* Keep project diagrams beside their text in narrower windows. */
 @media (min-width: 44rem) {
   main:has(img[src$="/chip.svg"]) p:has(> img[src$="/images/home/chip-to-apps.svg"]) {
     float: right;
@@ -232,15 +232,17 @@ img[src$="/images/home/chip-to-apps.svg"] {
   img[src$="/images/home/chip-to-apps.svg"] { margin-top: 0; }
 
   p:has(> img[src*="/images/home-server/"]),
-  p:has(> img[src*="/images/ai-agent/"][src$=".svg"]) {
+  p:has(> img[src*="/images/ai-agent/"][src$=".svg"]),
+  p:has(> img[src*="/images/site-generator/"][src$=".svg"]) {
     float: right;
     clear: both;
     width: min(46%, 480px);
     margin: 0 0 1.5rem 4%;
   }
 
-  /* Keep terminal output below the file access diagram at tablet widths too. */
-  p:has(> img[src*="/images/ai-agent/"][src$=".png"]) { clear: both; }
+  /* Keep terminal output below the diagrams at tablet widths too. */
+  p:has(> img[src*="/images/ai-agent/"][src$=".png"]),
+  p:has(> img[src*="/images/site-generator/"][src$=".png"]) { clear: both; }
 
   /* Let the NAS and restore sections wrap beside the preceding diagram.
      Sections with their own diagram and the final section start below it. */

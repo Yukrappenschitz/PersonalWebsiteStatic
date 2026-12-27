@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="678" viewBox="0 0 640 678"
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="584" viewBox="0 0 640 584"
      role="img" aria-labelledby="title description">
-  <title id="title">Building the site</title>
-  <desc id="description">For each Markdown file, Python extracts the title and converts the content to HTML. The shared template wraps both into a page. The generator copies CSS and images into the same output directory, ready for GitHub Pages.</desc>
+  <title id="title">Building the Site</title>
+  <desc id="description">Python extracts the Projects title and converts the Markdown to HTML. It fills the Title and Content placeholders in template.html and saves docs/projects/index.html. The stylesheet and images are copied directly from static/ into docs/.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
     .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
     .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .code { font-family: "Liberation Mono", monospace; font-size: 22px; }
     .mint { fill: #78e6bf; }
     .blue { fill: #9ccaff; }
     .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
@@ -15,46 +16,48 @@
     .signal { stroke: #9ccaff; }
   </style>
 
-  <rect width="640" height="678" rx="20" fill="#101417"/>
-  <text class="title" x="22" y="49">Building the site</text>
+  <rect width="640" height="584" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">Building the Site</text>
   <g class="line">
     <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
     <circle cx="611" cy="26" r="5"/>
     <circle cx="611" cy="54" r="5"/>
   </g>
 
-  <rect class="greenPanel" x="20" y="80" width="354" height="106" rx="14"/>
-  <g class="line">
-    <path d="M46 110h25l13 13v34H46zM71 110v13h13m-29 11h20m-20 11h14"/>
-  </g>
-  <text class="heading mint" x="225" y="125">Markdown</text>
-  <text x="225" y="158">Each page I write</text>
+  <!-- Follow the Projects page through the shared template. -->
+  <rect class="greenPanel" x="20" y="80" width="364" height="90" rx="14"/>
+  <path class="line" d="M103 97h18l9 9v22h-27zM121 97v9h9m-20 7h13m-13 7h9"/>
+  <text class="heading mint" x="225" y="122">Markdown</text>
+  <text class="code" x="202" y="154">content/projects/index.md</text>
 
-  <path class="line" d="M197 186v36m-9-9 9 9 9-9"/>
-  <rect class="panel" x="20" y="228" width="354" height="106" rx="14"/>
-  <text class="heading" x="197" y="271">Python generator</text>
-  <text x="197" y="306">Title and HTML content</text>
+  <path class="line" d="M202 170v32m-8-8 8 8 8-8"/>
+  <rect class="panel" x="20" y="208" width="364" height="90" rx="14"/>
+  <text class="heading" x="202" y="245">Python Generator</text>
+  <text x="202" y="278">Title and HTML Content</text>
 
-  <path class="line" d="M197 334v36m-9-9 9 9 9-9"/>
-  <rect class="panel" x="20" y="376" width="354" height="106" rx="14"/>
-  <text class="heading" x="197" y="419">Shared template</text>
-  <text x="197" y="454">Header, page and footer</text>
+  <path class="line" d="M202 298v32m-8-8 8 8 8-8"/>
+  <rect class="panel" x="20" y="336" width="364" height="116" rx="14"/>
+  <text class="heading" x="202" y="372">template.html</text>
+  <text class="code mint" x="202" y="406">{{ Title }}</text>
+  <text class="code mint" x="202" y="435">{{ Content }}</text>
 
   <!-- Static assets are copied directly, bypassing the parser. -->
-  <rect class="bluePanel" x="394" y="80" width="226" height="106" rx="14"/>
+  <rect class="bluePanel" x="402" y="80" width="218" height="128" rx="14"/>
   <g class="line signal">
-    <rect x="484" y="100" width="46" height="32" rx="4"/>
-    <circle cx="517" cy="110" r="4"/>
-    <path d="m485 127 13-14 13 14 6-6 11 10"/>
+    <rect x="491" y="98" width="40" height="28" rx="4"/>
+    <circle cx="520" cy="107" r="3"/>
+    <path d="m492 122 11-12 12 12 6-6 9 8"/>
   </g>
-  <text class="heading blue" x="507" y="165">Static files</text>
-  <path class="line signal" d="M507 186v100m0 70v162m-9-9 9 9 9-9"/>
-  <text class="blue" x="507" y="316">Copy CSS</text>
-  <text class="blue" x="507" y="345">and images</text>
+  <text class="heading blue" x="511" y="161">Static Files</text>
+  <text class="code" x="511" y="191">static/</text>
+  <path class="line signal" d="M511 208v94m0 88v94m-8-8 8 8 8-8"/>
+  <text class="blue" x="511" y="339">Copy CSS</text>
+  <text class="blue" x="511" y="370">and Images</text>
 
-  <path class="line" d="M197 482v36m-9-9 9 9 9-9"/>
-  <rect class="greenPanel" x="20" y="524" width="600" height="134" rx="14"/>
-  <text class="heading mint" x="320" y="568">Ready for GitHub Pages</text>
-  <text x="320" y="604">The docs folder holds the HTML pages,</text>
-  <text x="320" y="634">stylesheet and images.</text>
+  <path class="line" d="M202 452v32m-8-8 8 8 8-8"/>
+  <rect class="greenPanel" x="20" y="490" width="364" height="74" rx="14"/>
+  <text class="code mint" x="202" y="535">docs/projects/index.html</text>
+  <rect class="bluePanel" x="402" y="490" width="218" height="74" rx="14"/>
+  <text class="code blue" x="511" y="521">docs/index.css</text>
+  <text class="code blue" x="511" y="549">docs/images/</text>
 </svg>
