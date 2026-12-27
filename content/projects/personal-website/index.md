@@ -7,6 +7,8 @@ This is my first attempt at building a personal website and portfolio. The pages
 
 I wrote my own [static site generator](/projects/site-generator/) and Markdown parser in Python. For matters of desktop and mobile design, I consult my tribunal of AI agents, presided over by First Counsel Gemini the Gracious, Sir Claude the Conniving and Emperor Codex the Clever.
 
+Qwen the Quick-Witted serves as court jester.
+
 I check the results and occasionally overrule the tribunal. They do the CSS fiddling.
 
 Eventually, I’d like to turn this into a dynamic website.
