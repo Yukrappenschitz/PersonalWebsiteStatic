@@ -69,14 +69,16 @@ Can also configure how many characters the agent can read from a file at a time 
 
 ## Security and sandboxing
 
-![The file tools can see code.py and writing.txt in the working directory. The calculator project is outside that directory, so the tools can’t reach calculator.py.](/images/ai-agent/working-directory.svg)
+![The file tools can see my two scratchpads. The calculator project is outside the working directory, so the tools can’t reach calculator.py.](/images/ai-agent/working-directory.svg)
 [View the file access diagram at full size](/images/ai-agent/working-directory.svg)
 
 I pick a working directory and my harness restricts the agent’s file tools to that directory and its subdirectories.
 
-I gave it the exact same prompt as before, only this time I left the calculator project outside its working directory. It checked twice and asked me where `calculator.py` was.
+This time I left the calculator project outside its working directory and asked it to fix the calculator without giving it a filename.
 
-![The agent lists the working directory twice, finds only code.py and writing.txt and asks where calculator.py is.](/images/ai-agent/calculator-file-not-found.png)
+All it found were my two scratchpads. It even offered to write me a new calculator.
+
+![The agent finds only scratchpad for code.py and scratchpad for writing.txt. It offers to create a calculator, look elsewhere or ask for more details.](/images/ai-agent/calculator-file-not-found.png)
 [View the restricted working directory example at full size](/images/ai-agent/calculator-file-not-found.png)
 
 Say my harness won’t let the model read a particular file. What happens if the model writes a Python script that reads the file and asks my harness to run it?
