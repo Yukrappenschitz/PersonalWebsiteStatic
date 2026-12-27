@@ -13,7 +13,7 @@ Mine is considerably simpler. It currently has tools and only remembers what hap
 
 ## What the agent can do
 
-I wrote custom tools in Python and a harness that handles the model’s requests to use them (tool calls). For example, the agent can list the contents of a directory, read a file, write a file or run a Python script.
+Wrote custom tools in python and harness that handles the model’s requests to use them (tool calls). For example, the agent can list the contents of a directory, read a file, write a file or run a Python script.
 
 ![When I ask what it can do, the agent lists its file tools and explains how it can run Python scripts.](/images/ai-agent/ai-agent-capabilities.png)
 [View the agent’s reply at full size](/images/ai-agent/ai-agent-capabilities.png)
