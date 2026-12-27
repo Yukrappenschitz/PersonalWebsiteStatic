@@ -130,14 +130,61 @@ img[src*="/images/"] {
   border-radius: 0.75rem;
 }
 
-img[src*="/images/home-server/"][src$=".svg"] {
+img[src*="/images/"][src$=".svg"] {
   max-width: min(100%, 480px);
+}
+
+/* The server overview has two columns of services to read side by side. */
+img[src*="/images/"][src$="/home-server-overview.svg"] {
+  max-width: min(100%, 576px);
+}
+
+img[src$="/images/asteroids/asteroids-ship-firing.png"] {
+  max-width: min(100%, 640px);
 }
 
 img[src*="/images/"] + a {
   display: inline-block;
   margin-top: 0.5rem;
   font-size: 1rem;
+}
+
+/* Keep all three Home Server diagrams beside their text even in narrower windows. */
+@media (min-width: 44rem) {
+  p:has(> img[src*="/images/home-server/"]) {
+    float: right;
+    clear: both;
+    width: min(46%, 480px);
+    margin: 0 0 1.5rem 4%;
+  }
+
+  /* Let the NAS and restore sections wrap beside the preceding diagram.
+     Sections with their own diagram and the final section start below it. */
+  main:has(img[src$="/home-server-overview.svg"]) h2:not(:last-of-type, :has(+ p > img)) {
+    clear: none;
+  }
+}
+
+/* On wide screens, put the overview beside the opening paragraphs. */
+@media (min-width: 64rem) {
+  h1 + p:has(> img[src*="/images/"][src$=".svg"]) {
+    float: right;
+    width: min(46%, 480px);
+    margin: 0 0 1.5rem 4%;
+  }
+
+  h1 + p:has(> img[src*="/images/"][src$="/home-server-overview.svg"]) {
+    width: min(55%, 576px);
+  }
+
+  /* Keep wide terminal screenshots clear of the overview. */
+  p:has(> img[src*="/images/"]) { clear: both; }
+
+  /* The shorter introductions leave room for the screenshot beside the diagram. */
+  p:has(> img:is([src*="/images/bookbot/"], [src*="/images/asteroids/"])[src$=".png"]) {
+    clear: none;
+    display: flow-root;
+  }
 }
 
 /* Project and contact cards come from Markdown lists. */

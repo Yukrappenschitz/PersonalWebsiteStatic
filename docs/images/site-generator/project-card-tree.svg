@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="670" viewBox="0 0 640 670"
+     role="img" aria-labelledby="title description">
+  <title id="title">From list item to card</title>
+  <desc id="description">The parser turns a Markdown list into a tree. One list item contains a project link, a description and a GitHub link. The generator turns the tree into HTML, then CSS styles the list item as a card.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
+    .greenPanel { fill: #152b27; stroke: #589b87; stroke-width: 1.5; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .nodes text { text-anchor: start; }
+  </style>
+
+  <rect width="640" height="670" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">From list item to card</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <rect class="panel" x="20" y="80" width="600" height="314" rx="16"/>
+  <g class="line">
+    <path d="M76 150v43h42m32 26v136m0-98h46m-46 49h46m-46 49h46"/>
+    <circle cx="201" cy="257" r="5"/>
+    <circle cx="201" cy="306" r="5"/>
+    <circle cx="201" cy="355" r="5"/>
+  </g>
+  <rect class="greenPanel" x="42" y="102" width="68" height="50" rx="9"/>
+  <rect class="greenPanel" x="116" y="168" width="68" height="50" rx="9"/>
+  <text class="heading mint" x="76" y="136">ul</text>
+  <text class="heading mint" x="150" y="202">li</text>
+  <g class="nodes">
+    <text class="heading" x="132" y="136">Projects list</text>
+    <text class="heading" x="205" y="202">One project</text>
+    <text class="blue" x="226" y="265">Link</text>
+    <text x="305" y="265">Static Site Generator</text>
+    <text class="blue" x="226" y="314">Text</text>
+    <text x="305" y="314">Project description</text>
+    <text class="blue" x="226" y="363">Link</text>
+    <text x="305" y="363">View on GitHub</text>
+  </g>
+
+  <path class="line" d="M71 394v72m-9-9 9 9 9-9"/>
+  <text x="347" y="442">Python writes the HTML. CSS styles it.</text>
+
+  <!-- The same three children appear in the finished card. -->
+  <rect class="panel" x="20" y="472" width="600" height="178" rx="16"/>
+  <g class="nodes">
+    <text class="heading mint" x="46" y="517">Static Site Generator →</text>
+    <text x="46" y="556">I wrote my own static site generator and</text>
+    <text x="46" y="586">Markdown parser in Python…</text>
+    <text class="mint" x="46" y="627">View on GitHub ↗</text>
+  </g>
+</svg>

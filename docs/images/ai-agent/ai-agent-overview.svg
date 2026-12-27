@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="494" viewBox="0 0 640 494"
+     role="img" aria-labelledby="title description">
+  <title id="title">From a prompt to a patch</title>
+  <desc id="description">I ask my terminal agent to fix calculator.py. The model chooses what to do and my Python harness gives it tools to inspect files, run code and write edits. In this example the agent reports changing division’s precedence from 3 to 2 to match multiplication.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .label { font-size: 21px; font-weight: bold; letter-spacing: 0.6px; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
+    .greenPanel { fill: #152b27; stroke: #589b87; stroke-width: 1.5; }
+    .bluePanel { fill: #182733; stroke: #557ba0; stroke-width: 1.5; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+    .number { font-size: 44px; font-weight: bold; }
+  </style>
+
+  <rect width="640" height="494" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">From a prompt to a patch</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <!-- The prompt and reported edit come from the same terminal run. -->
+  <rect class="panel" x="20" y="78" width="600" height="74" rx="13"/>
+  <path class="line" d="m43 105 10 10-10 10m18 0h14"/>
+  <text x="340" y="123">Can you fix the bug in calculator.py?</text>
+  <path class="line" d="M453 152v28m-8-8 8 8 8-8"/>
+
+  <rect class="bluePanel" x="20" y="185" width="226" height="158" rx="14"/>
+  <g class="line signal">
+    <rect x="114" y="203" width="38" height="32" rx="7"/>
+    <path d="M124 213h18v12h-18zM124 197v6m18-6v6m-18 32v6m18-6v6m10-22h7m-52 0h7"/>
+  </g>
+  <text class="heading blue" x="133" y="272">AI model</text>
+  <text x="133" y="301">Chooses the</text>
+  <text x="133" y="328">next step</text>
+
+  <path class="line" d="M258 265h44m-36-8-8 8 8 8m28-16 8 8-8 8"/>
+  <rect class="greenPanel" x="314" y="185" width="306" height="158" rx="14"/>
+  <g class="line">
+    <path d="m454 204-15 15 15 15m26-30 15 15-15 15m-8-33-10 36"/>
+  </g>
+  <text class="heading mint" x="467" y="272">My Python harness</text>
+  <text x="467" y="301">Reads and edits files,</text>
+  <text x="467" y="328">runs Python scripts</text>
+  <path class="line" d="M453 343v28m-8-8 8 8 8-8"/>
+
+  <rect class="panel" x="20" y="376" width="600" height="98" rx="14"/>
+  <text class="label" x="220" y="414">REPORTED FIX</text>
+  <text class="heading" x="220" y="450">Division precedence</text>
+  <text class="number" x="423" y="441">3</text>
+  <path class="line" d="M459 426h55m-11-11 11 11-11 11"/>
+  <text class="number mint" x="552" y="441">2</text>
+</svg>

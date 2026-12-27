@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="506" viewBox="0 0 640 506"
+     role="img" aria-labelledby="title description">
+  <title id="title">Inside the game loop</title>
+  <desc id="description">In my Python and Pygame game, WASD controls the ship and the spacebar fires. Each frame I handle input, update the moving objects, check collisions and draw the scene. The frame rate is capped at 60 frames per second.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
+    .greenPanel { fill: #152b27; stroke: #589b87; stroke-width: 1.5; }
+    .bluePanel { fill: #182733; stroke: #557ba0; stroke-width: 1.5; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+  </style>
+
+  <rect width="640" height="506" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">Inside the game loop</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <!-- A frame of gameplay, with the controls shown above it. -->
+  <rect class="panel" x="20" y="78" width="600" height="264" rx="16"/>
+  <path d="M21 153h598" stroke="#43545c" stroke-width="2"/>
+  <g class="greenPanel">
+    <rect x="38" y="94" width="42" height="43" rx="8"/>
+    <rect x="87" y="94" width="42" height="43" rx="8"/>
+    <rect x="136" y="94" width="42" height="43" rx="8"/>
+    <rect x="185" y="94" width="42" height="43" rx="8"/>
+  </g>
+  <text class="heading mint" x="59" y="125">W</text>
+  <text class="heading mint" x="108" y="125">A</text>
+  <text class="heading mint" x="157" y="125">S</text>
+  <text class="heading mint" x="206" y="125">D</text>
+  <text x="271" y="124">Fly</text>
+  <rect class="bluePanel" x="349" y="94" width="144" height="43" rx="8"/>
+  <text class="heading blue" x="421" y="125">Space</text>
+  <text x="552" y="124">Shoot</text>
+
+  <g class="line signal">
+    <circle cx="86" cy="224" r="35"/>
+    <circle cx="139" cy="295" r="16"/>
+    <circle cx="288" cy="188" r="14"/>
+    <circle cx="379" cy="291" r="29"/>
+    <circle cx="524" cy="231" r="56"/>
+    <circle cx="583" cy="303" r="17"/>
+  </g>
+  <g transform="rotate(-9 246 252)">
+    <path class="line" d="M217 225 298 252 217 279z" style="fill:#152b27;stroke-width:4"/>
+    <path class="line" d="M202 239h-17m17 13h-39m39 13h-17"/>
+    <g fill="#f4f7f6">
+      <circle cx="329" cy="252" r="5"/>
+      <circle cx="384" cy="252" r="5"/>
+      <circle cx="439" cy="252" r="5"/>
+    </g>
+  </g>
+
+  <!-- The return arrow represents the next frame. -->
+  <text class="heading" x="94" y="391">Move</text>
+  <text class="heading" x="319" y="391">Check collisions</text>
+  <text class="heading" x="547" y="391">Draw</text>
+  <path class="line" d="M153 382h40m-8-8 8 8-8 8m260-8h40m-8-8 8 8-8 8"/>
+  <path class="line" d="M547 410v27q0 12-12 12h-61m-308 0h-60q-12 0-12-12v-27m-8 8 8-8 8 8"/>
+  <text class="mint" x="320" y="444">Python + Pygame</text>
+  <text x="320" y="476">60 FPS cap</text>
+</svg>
