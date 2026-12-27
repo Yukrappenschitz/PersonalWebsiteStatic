@@ -139,8 +139,14 @@ img[src$="/images/memes/matrix-pooh.jpg"],
 img[src$="/images/memes/kitten-on-demon-throne.jpg"] {
   float: right;
   clear: right;
+  margin-left: 3%;
+}
+img[src$="/images/memes/matrix-pooh.jpg"] {
+  width: min(26%, 13.5rem);
+  margin-bottom: 0.75rem;
+}
+img[src$="/images/memes/kitten-on-demon-throne.jpg"] {
   width: min(23%, 12rem);
-  margin: 0 0 0.75rem 3%;
 }
 main:has(img[src$="/images/memes/horse-smirk.jpg"]) h1 + p + p + p { clear: left; }
 p:first-child + h1 {
