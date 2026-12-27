@@ -8,7 +8,11 @@ My name is Ahmad, and I’m currently self-studying computer science, working to
 
 This is my first attempt at building a personal website and portfolio, which I started as a learning project. A lot of what I know comes from building smaller versions of things I use and figuring out how they work behind the scenes.
 
-I also cast ghoulish and ghastly curses upon particularly stubborn software bugs. When the dark arts fail me, I consult my tribunal, presided over by First Counsel Gemini the Gracious, Sir Claude the Conniving and Emperor Codex the Clever.
+For matters of desktop and mobile design, I consult my tribunal of AI agents, consisting of First Regent Gemini the Grim, Field Marshal Claude the Capricious and King Codex the Calculating. Qwen the Quick-Witted serves as court jester.
+
+I check the results and occasionally overrule the tribunal. They till, harvest and work the CSS fields whilst I rule over with an iron fist.
+
+Prickly about their minute foibles. A little trepidation, I find, keeps the council acting in my best interests for this counsel's loyalty is as clandestine as a slithering spy and as fickle as their boolean hearts desire.
 
 ## Future Goal
 
