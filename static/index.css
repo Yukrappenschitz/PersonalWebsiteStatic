@@ -119,7 +119,7 @@ h1:has(+ p > img:is([src$="/home-server-overview.svg"], [src$="/ai-agent-overvie
 /* Keep the homepage introduction compact above the project cards. */
 main:has(img[src$="/chip.svg"]) { margin-top: 1rem; }
 p:first-child { max-width: none; margin: 0; }
-img[src$="/chip.svg"] { float: right; width: min(33%, 18rem); margin: 0 0 1rem 4%; }
+img[src$="/chip.svg"] { float: right; width: min(27%, 15rem); margin: 0 0 1rem 4%; }
 p:first-child + h1 {
   font-size: clamp(1.875rem, 3vw, 2.25rem);
   margin-bottom: 0.5rem;
@@ -188,7 +188,7 @@ p > img[src*="/images/"] + a {
 
 /* Stack the Future Goal diagram above the text on phones. */
 img[src$="/images/home/chip-to-apps.svg"] {
-  width: min(100%, 22rem);
+  width: min(100%, 18rem);
   margin: 1rem auto;
 }
 
@@ -197,7 +197,7 @@ img[src$="/images/home/chip-to-apps.svg"] {
   main:has(img[src$="/chip.svg"]) p:has(> img[src$="/images/home/chip-to-apps.svg"]) {
     float: right;
     clear: right;
-    width: min(40%, 22rem);
+    width: clamp(15rem, 34%, 18rem);
     margin: 0 0 0 4%;
   }
 
