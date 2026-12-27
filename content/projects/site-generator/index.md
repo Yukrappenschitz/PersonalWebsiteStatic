@@ -9,16 +9,17 @@ Wrote unit tests for the parser and shell scripts to run the tests, build and se
 
 I’d like to improve how the parser handles code blocks and add support for nested elements.
 
-[View the generator on GitHub](https://github.com/Yukrappenschitz/StaticSiteGenerator) · [View this website’s source on GitHub](https://github.com/Yukrappenschitz/PersonalWebsiteStatic)
+[View the generator on GitHub](https://github.com/Yukrappenschitz/StaticSiteGenerator)
+[View this website’s source on GitHub](https://github.com/Yukrappenschitz/PersonalWebsiteStatic)
 
-## How I wrote the parser
+## The Parser
 
 ![The Projects list branches into list items. This one contains a diagram, a project link, a description and a GitHub link. CSS turns the list item into a card.](/images/site-generator/project-card-tree.svg)
 [View the project card diagram at full size](/images/site-generator/project-card-tree.svg)
 
 I wrote the whole grid of cards on my [Projects page](/projects/) as a bulleted list in Markdown.
 
-My parser splits the page into blocks at blank lines. If every line in a block starts with a dash and a space, it’s a bulleted list. I then use regular expressions to pick out the links in each item.
+My parser splits the page into blocks at blank lines. If every line in a block starts with a dash and a space, it’s a bulleted list. For each item, I use regular expressions to pick out the images first, then the links.
 
 The parser stores the page as a tree of Python objects. The list has a child node for each project. Under the node for this project, you’ll find the little diagram at the top of the card, a link to the page you’re reading, a short description and a link to GitHub.
 

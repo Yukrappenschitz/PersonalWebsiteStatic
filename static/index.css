@@ -116,6 +116,14 @@ h1:has(+ p > img:is([src$="/home-server-overview.svg"], [src$="/ai-agent-overvie
   }
 }
 
+/* Give each repository link its own line beside the generator overview. */
+p:has(> a[href$="/StaticSiteGenerator"] + a) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
 /* Keep the homepage introduction compact above the project cards. */
 main:has(img[src$="/chip.svg"]) { margin-top: 1rem; }
 p:first-child:has(> img[src$="/images/memes/matrix-pooh.jpg"]) { max-width: none; margin: 0; }
