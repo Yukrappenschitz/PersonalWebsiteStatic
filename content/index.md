@@ -1,4 +1,5 @@
 ![Illustration of a chip on a circuit board](/chip.svg)
+![Winnie the Pooh in sunglasses and a black coat against green Matrix code.](/images/memes/matrix-pooh.jpg)
 
 # Hello!
 
