@@ -5,7 +5,7 @@
 
 This is my first attempt at building a personal website and portfolio. The pages are written in Markdown and share an HTML template. I host the finished website on GitHub Pages.
 
-I wrote my own [static site generator](/projects/site-generator/) and Markdown parser in Python. I tell the AI agents how I want things to look on desktop and mobile, check the results and ask for changes. They do the actual CSS fiddling.
+I wrote my own [static site generator](/projects/site-generator/) and Markdown parser in Python. The AI agents and I work on how I want things to look on desktop and mobile, check the results and ask for changes. They do the CSS fiddling.
 
 Eventually, I’d like to turn this into a dynamic website.
 
