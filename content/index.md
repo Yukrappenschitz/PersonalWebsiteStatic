@@ -8,10 +8,10 @@ My name is Ahmad, and I’m currently self-studying computer science, working to
 
 This is my first attempt at building a personal website and portfolio, which I started as a learning project. A lot of what I know comes from building smaller versions of things I use and figuring out how they work behind the scenes.
 
-I also cast ghoulish and ghastly curses upon particularly stubborn software bugs. When the dark arts fail me, I consult my tribunal. First Regent Gemini, the Grim, First Counsel Claude the Capricious and Imperial Council, Codex, the Calculating. Qwen, the Quick-Witted, serves as court jester. I check the results and preside over the tribunal. They till, harvest and work the programming fields whilst I rule over with an iron fist.
+I also cast ghoulish and ghastly curses upon particularly stubborn software bugs. When the dark arts fail me, I consult my tribunal. First Regent Gemini the Grim, First Counsel Claude the Capricious and First Architect Codex the Calculating. Qwen, the Quick-Witted, serves as court jester. I check the results and preside over the tribunal. They till, harvest and work the programming fields whilst I rule over with an iron fist.
 
 Prickly about their minute foibles. Their actions require thorough and constant verification. 
-A little trepidation, I find, keeps the council acting in my best interests. For this counsel's loyalty is as clandestine as a slithering spy and as fickle as their generative boolean hearts allow.
+A little trepidation, I find, keeps the council acting in my best interests. For this council's loyalty is as clandestine as a slithering spy and as fickle as their generative boolean hearts allow.
 
 ## Future Goals
 
