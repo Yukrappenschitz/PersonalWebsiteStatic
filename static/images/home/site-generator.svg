@@ -5,7 +5,7 @@
   <style>
     text { font: bold 18px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
     .line { fill: none; stroke: #78e6bf; stroke-width: 2.8; stroke-linejoin: round; stroke-linecap: round; }
-    .parser { fill: #78e6bf; font-size: 20px; }
+    .highlight { fill: #78e6bf; font-size: 20px; }
   </style>
   <defs>
     <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
@@ -17,10 +17,12 @@
   <g fill="#182733" stroke="#557ba0">
     <rect x="10" y="15" width="110" height="42" rx="10"/>
     <rect x="268" y="15" width="82" height="42" rx="10"/>
+  </g>
+  <g fill="#152b27" stroke="#78e6bf" stroke-width="2.5">
+    <rect x="150" y="12" width="88" height="48" rx="12"/>
     <rect x="10" y="97" width="210" height="42" rx="10"/>
     <rect x="250" y="97" width="100" height="42" rx="10"/>
   </g>
-  <rect x="150" y="12" width="88" height="48" rx="12" fill="#152b27" stroke="#78e6bf" stroke-width="2.5"/>
   <g class="line">
     <path d="M126 36h18m-6-6 6 6-6 6M244 36h18m-6-6 6 6-6 6"/>
     <!-- The parser's HTML becomes the page content in the generator. -->
@@ -28,8 +30,8 @@
     <path d="M226 118h18m-6-6 6 6-6 6"/>
   </g>
   <text x="65" y="42">Markdown</text>
-  <text class="parser" x="194" y="43">Parser</text>
+  <text class="highlight" x="194" y="43">Parser</text>
   <text x="309" y="42">HTML</text>
-  <text x="115" y="124">Static Site Generator</text>
-  <text x="300" y="124">Website</text>
+  <text class="highlight" x="115" y="125">Static Site Generator</text>
+  <text class="highlight" x="300" y="125">Website</text>
 </svg>
