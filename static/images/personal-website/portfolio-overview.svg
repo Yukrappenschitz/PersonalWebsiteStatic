@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="562" viewBox="0 0 640 562"
      role="img" aria-labelledby="title description">
-  <title id="title">How I Built This Website</title>
+  <title id="title">How This Website Is Built</title>
   <desc id="description">Markdown supplies the page content, HTML defines the shared layout and CSS styles it. My Python generator builds the portfolio, including its stylesheet, for GitHub Pages. The first three project cards show the home server, coding agent and site generator.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
@@ -16,7 +16,7 @@
   </style>
 
   <rect width="640" height="562" rx="20" fill="#101417"/>
-  <text class="title" x="22" y="49">How I Built This Website</text>
+  <text class="title" x="22" y="49">How This Website Is Built</text>
   <g class="line">
     <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
     <circle cx="611" cy="26" r="5"/>
