@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336"
+     role="img" aria-labelledby="title description">
+  <title id="title">What the File Tools Can See</title>
+  <desc id="description">For this run, I restricted the file tools to a working directory containing code.py and writing.txt. The calculator project, including pkg/calculator.py, was outside that directory.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .label { font-size: 21px; font-weight: bold; letter-spacing: 0.6px; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+    .entries text { text-anchor: start; }
+  </style>
+
+  <rect width="640" height="336" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">What the File Tools Can See</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <!-- Only the directory on the left was available to the file tools. -->
+  <rect x="20" y="80" width="290" height="236" rx="14" fill="#152b27" stroke="#589b87" stroke-width="1.5"/>
+  <rect x="330" y="80" width="290" height="236" rx="14" fill="#182733" stroke="#557ba0" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <g class="line">
+    <path d="M48 135v-30h15l6 7h22v23zM48 118h43"/>
+    <path d="M64 198v78h23m-23-46h23"/>
+  </g>
+  <g class="line signal">
+    <path d="M358 135v-30h15l6 7h22v23zM358 118h43"/>
+    <path d="M374 198v32h23M424 250v26h22"/>
+  </g>
+  <text class="label mint" x="194" y="129">VISIBLE</text>
+  <text class="label blue" x="505" y="129">NOT VISIBLE</text>
+  <text class="heading" x="165" y="177">Working Directory</text>
+  <text class="heading" x="475" y="177">Calculator Project</text>
+  <g class="entries">
+    <text x="102" y="238">code.py</text>
+    <text x="102" y="284">writing.txt</text>
+    <text x="412" y="238">pkg/</text>
+    <text x="458" y="284">calculator.py</text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 # AI Coding Agent and Harness
 
-![The model picks the next step and my Python harness runs the tools. The agent reports changing division’s precedence from 3 to 2 to match multiplication.](/images/ai-agent/ai-agent-overview.svg)
+![The model picks the next step and my Python harness runs the tools. The agent fixed the calculator by changing division’s precedence from 3 to 2 to match multiplication.](/images/ai-agent/ai-agent-overview.svg)
 [View the coding agent overview at full size](/images/ai-agent/ai-agent-overview.svg)
 
 Built my own terminal-based AI coding agent and wrote a harness for it in Python. It can rummage through my files, read and edit code, run Python scripts and attempt to fix bugs.
@@ -13,17 +13,19 @@ Mine is considerably simpler. It currently has tools and only remembers what hap
 
 ## What the agent can do
 
-I wrote custom tools in Python. They let the agent list the contents of a directory, read a file, write a file or run a Python script.
+I wrote four tools in Python (and the code that handles the model’s tool calls). They let the agent list the contents of a directory, read a file, write a file or run a Python script.
 
 ![When I ask what it can do, the agent lists its file tools and explains how it can run Python scripts.](/images/ai-agent/ai-agent-capabilities.png)
 [View the agent’s reply at full size](/images/ai-agent/ai-agent-capabilities.png)
 
-I asked it to fix a bug in `calculator.py`. It says it gave division and multiplication the same precedence and all nine tests passed.
+I asked it to fix a bug in `calculator.py`. I didn’t tell it what the bug was or where to find the file.
 
-![The agent lists files, reads code and runs Python twice. Its last tool call writes the file.](/images/ai-agent/calculator-precedence-fix.png)
-[View the tool calls and the agent’s reported fix at full size](/images/ai-agent/calculator-precedence-fix.png)
+It found `pkg/calculator.py`, ran the tests and figured out my calculator was giving division higher precedence than multiplication.
 
-See those two calls to run Python? Both came _before_ it wrote the fix.
+Once it fixed the bug, it ran the tests again. All nine passed. It even tried a few calculations with both multiplication and division to make sure it got the order right.
+
+![The terminal shows some of the tool calls and the agent’s summary of the fix in pkg/calculator.py, the nine passing tests and the additional checks.](/images/ai-agent/calculator-precedence-fix.png)
+[View the tool calls and calculator fix at full size](/images/ai-agent/calculator-precedence-fix.png)
 
 ## What exactly is a harness?
 
@@ -65,18 +67,23 @@ I can choose the model, adjust its temperature and change the system prompt. Als
 
 Can also configure how many characters the agent can read from a file at a time and how long a Python script is allowed to run. Currently, I’ve set those limits to 10,000 characters and 30 seconds, respectively.
 
-I can set the working directory and restrict which files the agent’s tools can access.
+## Security and sandboxing
 
-Same prompt. This time it couldn’t even find `calculator.py`.
+![The file tools can see code.py and writing.txt in the working directory. The calculator project is outside that directory, so the tools can’t reach calculator.py.](/images/ai-agent/working-directory.svg)
+[View the file access diagram at full size](/images/ai-agent/working-directory.svg)
 
-![With the same prompt, the agent checks the working directory twice, can’t find calculator.py and asks me where it is.](/images/ai-agent/calculator-file-not-found.png)
-[View the missing file example at full size](/images/ai-agent/calculator-file-not-found.png)
+I pick a working directory and my harness restricts the agent’s file tools to that directory and its subdirectories.
 
-## What I still need to work on
+I gave it the exact same prompt as before, only this time I left the calculator project outside its working directory. It checked twice and asked me where `calculator.py` was.
+
+![The agent lists the working directory twice, finds only code.py and writing.txt and asks where calculator.py is.](/images/ai-agent/calculator-file-not-found.png)
+[View the restricted working directory example at full size](/images/ai-agent/calculator-file-not-found.png)
 
 Say my harness won’t let the model read a particular file. What happens if the model writes a Python script that reads the file and asks my harness to run it?
 
-That’s one of the reasons I’d like to improve the agent’s sandboxing before letting more powerful models loose, even inside a VM or container.
+The script can open the file without going through my file tools, provided it has permission to read it. That’s one of the reasons I’d like to improve the agent’s sandboxing before letting more powerful models loose, even inside a VM or container.
+
+## What I still need to work on
 
 As I learn more about how the models themselves work and my coding skills improve, I’d like to experiment with MCP and RAG. Eventually, I’d like to build a GUI for the agent, too.
 

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="584" viewBox="0 0 640 584"
      role="img" aria-labelledby="title description">
   <title id="title">From a Prompt to a Patch</title>
-  <desc id="description">I ask my terminal agent to fix calculator.py. The model chooses what to do and my Python harness gives it tools to inspect files, run code and write edits. In this example the agent reports changing division’s precedence from 3 to 2 to match multiplication.</desc>
+  <desc id="description">I ask my terminal agent to fix calculator.py. The model chooses what to do and my Python harness gives it tools to inspect files, run code and write edits. The agent changes division’s precedence from 3 to 2 to match multiplication. All nine tests pass.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
     .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
@@ -25,7 +25,7 @@
     <circle cx="611" cy="54" r="5"/>
   </g>
 
-  <!-- The prompt and reported edit come from the same terminal run. -->
+  <!-- The prompt and edit come from the same terminal run. -->
   <rect class="panel" x="20" y="78" width="600" height="74" rx="13"/>
   <path class="line" d="m43 105 10 10-10 10m18 0h14"/>
   <text x="340" y="123">Can you fix the bug in calculator.py?</text>
@@ -52,7 +52,9 @@
 
   <!-- Multiplication stays at 2. Only division changes. -->
   <rect class="panel" x="20" y="376" width="600" height="188" rx="14"/>
-  <text class="label mint operator" x="48" y="410">REPORTED FIX</text>
+  <text class="label mint operator" x="48" y="410">CALCULATOR FIX</text>
+  <path class="line" d="m375 401 7 7 14-16"/>
+  <text class="label mint" x="503" y="410">9 TESTS PASSED</text>
   <text class="heading operator" x="48" y="445">Operator Precedence</text>
   <text class="heading" x="401" y="445">Before</text>
   <text class="heading" x="548" y="445">After</text>

@@ -159,6 +159,9 @@ img[src*="/images/"] + a {
     margin: 0 0 1.5rem 4%;
   }
 
+  /* Keep terminal output below the file access diagram at tablet widths too. */
+  p:has(> img[src*="/images/ai-agent/"][src$=".png"]) { clear: both; }
+
   /* Let the NAS and restore sections wrap beside the preceding diagram.
      Sections with their own diagram and the final section start below it. */
   main:has(img[src$="/home-server-overview.svg"]) h2:not(:last-of-type, :has(+ p > img)) {
