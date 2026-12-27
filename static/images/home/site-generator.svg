@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="154" viewBox="0 0 360 154"
      role="img" aria-labelledby="title description">
   <title id="title">Static Site Generator</title>
-  <desc id="description">My static site generator turns Markdown into HTML for this website.</desc>
+  <desc id="description">My parser converts Markdown to HTML. My static site generator puts that HTML into a template to build the website.</desc>
   <style>
-    text { font: bold 17px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
+    text { font: bold 18px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
     .line { fill: none; stroke: #78e6bf; stroke-width: 2.8; stroke-linejoin: round; stroke-linecap: round; }
-    .blue { stroke: #9ccaff; }
+    .parser { fill: #78e6bf; font-size: 20px; }
   </style>
   <defs>
     <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
@@ -13,24 +13,23 @@
     </pattern>
   </defs>
   <rect width="360" height="154" fill="#101417"/>
-  <rect width="360" height="108" fill="url(#dots)"/>
-  <!-- Markdown, generator, HTML document and browser -->
+  <rect width="360" height="154" fill="url(#dots)"/>
   <g fill="#182733" stroke="#557ba0">
-    <rect x="21" y="27" width="56" height="58" rx="13"/>
-    <rect x="205" y="27" width="56" height="58" rx="13"/>
-    <rect x="289" y="27" width="56" height="58" rx="13"/>
+    <rect x="10" y="15" width="110" height="42" rx="10"/>
+    <rect x="268" y="15" width="82" height="42" rx="10"/>
+    <rect x="10" y="97" width="210" height="42" rx="10"/>
+    <rect x="250" y="97" width="100" height="42" rx="10"/>
   </g>
-  <rect x="113" y="23" width="64" height="66" rx="15" fill="#152b27" stroke="#589b87" stroke-width="2"/>
+  <rect x="150" y="12" width="88" height="48" rx="12" fill="#152b27" stroke="#78e6bf" stroke-width="2.5"/>
   <g class="line">
-    <path d="M84 56h22m-5-5 5 5-5 5M184 56h14m-5-5 5 5-5 5M268 56h14m-5-5 5 5-5 5"/>
-    <path class="blue" d="M34 37h20l10 10v28H34zM54 37v10h10M44 51l-3 15m12-15-3 15m-11-11h17m-18 7h17"/>
-    <path d="M135 45l-11 11 11 11m20-22 11 11-11 11m-6-27-8 32"/>
-    <path class="blue" d="M218 37h20l10 10v28h-30zM238 37v10h10m-20 7-5 6 5 6m10-12 5 6-5 6m-4-14-3 16"/>
-    <rect class="blue" x="297" y="39" width="40" height="34" rx="4"/>
-    <path class="blue" d="M297 48h40m-33 7h9v11h-9zm15 0h11m-11 6h11m-11 6h6"/>
+    <path d="M126 36h18m-6-6 6 6-6 6M244 36h18m-6-6 6 6-6 6"/>
+    <!-- The parser's HTML becomes the page content in the generator. -->
+    <path d="M309 57v12q0 8-8 8H123q-8 0-8 8v7m-6-6 6 6 6-6"/>
+    <path d="M226 118h18m-6-6 6 6-6 6"/>
   </g>
-  <text x="49" y="116">Markdown</text>
-  <text x="145" y="116" style="fill:#78e6bf">Static Site<tspan x="145" dy="21">Generator</tspan></text>
-  <text x="233" y="116">HTML</text>
-  <text x="317" y="116">Website</text>
+  <text x="65" y="42">Markdown</text>
+  <text class="parser" x="194" y="43">Parser</text>
+  <text x="309" y="42">HTML</text>
+  <text x="115" y="124">Static Site Generator</text>
+  <text x="300" y="124">Website</text>
 </svg>
