@@ -1,5 +1,6 @@
 ![A horse smirking with one eyebrow raised.](/images/memes/horse-smirk.jpg)
 ![Winnie the Pooh in sunglasses and a black coat against green Matrix code.](/images/memes/matrix-pooh.jpg)
+![A tiny white kitten sits on a horned throne surrounded by flames.](/images/memes/kitten-on-demon-throne.jpg)
 
 # Hello!
 

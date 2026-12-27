@@ -134,11 +134,15 @@ img[src$="/images/memes/horse-smirk.jpg"] {
 main:has(img[src$="/images/memes/horse-smirk.jpg"]) h1 + p + p {
   display: flow-root;
 }
-img[src$="/images/memes/matrix-pooh.jpg"] {
+/* Stack Pooh and the kitten along one edge of the introduction. */
+img[src$="/images/memes/matrix-pooh.jpg"],
+img[src$="/images/memes/kitten-on-demon-throne.jpg"] {
   float: right;
-  width: min(32%, 21rem);
+  clear: right;
+  width: min(23%, 12rem);
   margin: 0 0 0.75rem 3%;
 }
+main:has(img[src$="/images/memes/horse-smirk.jpg"]) h1 + p + p + p { clear: left; }
 p:first-child + h1 {
   font-size: clamp(1.875rem, 3vw, 2.25rem);
   margin-bottom: 0.5rem;
@@ -354,7 +358,8 @@ li:has(> b:first-child) {
   header a { padding-inline: 0.65rem; }
   img[src$="/chip.svg"] { display: none; }
   img[src$="/images/memes/horse-smirk.jpg"] { width: 18%; }
-  img[src$="/images/memes/matrix-pooh.jpg"] { width: min(30%, 7rem); }
+  img[src$="/images/memes/matrix-pooh.jpg"],
+  img[src$="/images/memes/kitten-on-demon-throne.jpg"] { width: min(27%, 6rem); }
   body { font-size: 1rem; }
   footer { gap: 0.5rem; font-size: 0.85rem; }
 }
