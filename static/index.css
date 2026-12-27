@@ -149,9 +149,10 @@ img[src*="/images/"] + a {
   font-size: 1rem;
 }
 
-/* Keep all three Home Server diagrams beside their text even in narrower windows. */
+/* Keep the Home Server and AI agent diagrams beside their text in narrower windows. */
 @media (min-width: 44rem) {
-  p:has(> img[src*="/images/home-server/"]) {
+  p:has(> img[src*="/images/home-server/"]),
+  p:has(> img[src*="/images/ai-agent/"][src$=".svg"]) {
     float: right;
     clear: both;
     width: min(46%, 480px);

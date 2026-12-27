@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="606" viewBox="0 0 640 606"
      role="img" aria-labelledby="title description">
-  <title id="title">Who opens calculator.py?</title>
+  <title id="title">Who Opens calculator.py?</title>
   <desc id="description">The Python harness sends the request and tool descriptions to the model. The model requests a file read. The harness runs the tool locally and sends the file contents back to the model.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
     .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
     .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .tool { font-family: "Liberation Mono", monospace; }
     .mint { fill: #78e6bf; }
     .blue { fill: #9ccaff; }
     .greenPanel { fill: #152b27; stroke: #589b87; stroke-width: 1.5; }
@@ -16,7 +17,7 @@
   </style>
 
   <rect width="640" height="606" rx="20" fill="#101417"/>
-  <text class="title" x="22" y="49">Who opens calculator.py?</text>
+  <text class="title" x="22" y="49">Who Opens calculator.py?</text>
   <g class="line">
     <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
     <circle cx="611" cy="26" r="5"/>
@@ -34,13 +35,13 @@
     <rect x="454" y="100" width="44" height="30" rx="4"/>
     <path d="m463 109 6 6-6 6m13 0h10"/>
   </g>
-  <text class="heading blue" x="164" y="165">Model</text>
-  <text class="heading mint" x="476" y="165">Python harness</text>
+  <text class="heading blue" x="164" y="165">AI Model</text>
+  <text class="heading mint" x="476" y="165">My Python Harness</text>
 
   <path class="guide" d="M92 184v366m456-366v194m0 96v76"/>
-  <text x="320" y="228">My prompt and available tools</text>
+  <text x="320" y="228">My Prompt and Tool Descriptions</text>
   <path class="line" d="M548 250H92m12-10-12 10 12 10"/>
-  <text x="320" y="308">Request to read calculator.py</text>
+  <text x="320" y="308">Request to Read calculator.py</text>
   <path class="line signal" d="M92 330h456m-12-10 12 10-12 10"/>
 
   <!-- The file stays on the harness side. -->
@@ -48,10 +49,10 @@
   <g class="line">
     <path d="M242 403h24l12 12v34h-36zM266 403v12h12m-28 11h20m-20 10h14"/>
   </g>
-  <text class="heading mint" x="446" y="417">The harness runs</text>
-  <text x="446" y="450">the file reader on my PC.</text>
+  <text class="heading mint" x="446" y="417">File Reader on My PC</text>
+  <text class="tool" x="446" y="450">get_file_content</text>
 
-  <text x="320" y="528">File contents</text>
+  <text x="320" y="528">Contents of calculator.py</text>
   <path class="line" d="M548 550H92m12-10-12 10 12 10"/>
   <circle class="mint" cx="548" cy="250" r="6"/>
   <circle class="blue" cx="92" cy="330" r="6"/>
