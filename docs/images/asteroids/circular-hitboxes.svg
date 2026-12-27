@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="532" viewBox="0 0 640 532"
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="612" viewBox="0 0 640 612"
      role="img" aria-labelledby="title description">
-  <title id="title">Did that actually hit me?</title>
-  <desc id="description">In this example the ship and asteroid are 140 units apart. Their circular hitboxes have radii of 65 and 95 units. The circles overlap even though the triangle is still clear of the asteroid, so the game registers a collision.</desc>
+  <title id="title">Did That Actually Hit Me?</title>
+  <desc id="description">The ship has a 20-pixel hitbox radius and the medium asteroid has a 40-pixel radius. Their centers are 56 pixels apart, so the circles overlap by 4 pixels along the center line. The triangular ship still looks clear.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
     .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
@@ -16,38 +16,42 @@
     .guide { fill: none; stroke: #91a4ad; stroke-width: 2; stroke-dasharray: 6 7; }
   </style>
 
-  <rect width="640" height="532" rx="20" fill="#101417"/>
-  <text class="title" x="22" y="49">Did that actually hit me?</text>
+  <rect width="640" height="612" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">Did That Actually Hit Me?</text>
   <g class="line">
     <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
     <circle cx="611" cy="26" r="5"/>
     <circle cx="611" cy="54" r="5"/>
   </g>
 
-  <rect class="panel" x="20" y="80" width="600" height="302" rx="16"/>
-  <text class="label mint" x="132" y="123">SHIP HITBOX</text>
-  <text class="label blue" x="505" y="123">ASTEROID</text>
-  <path class="line" d="M133 140v24l54 34"/>
-  <path class="line signal" d="M505 140v24l-24 32"/>
+  <rect class="panel" x="20" y="80" width="600" height="382" rx="16"/>
+  <text class="label mint" x="128" y="124">SHIP HITBOX</text>
+  <path class="line" d="M128 140v26l37 37"/>
+  <text class="label blue" x="452" y="124">ASTEROID</text>
 
-  <!-- All distances in the example use the same scale. -->
-  <circle cx="390" cy="219" r="95" fill="#9ccaff" fill-opacity=".12" stroke="#9ccaff" stroke-width="3"/>
-  <circle cx="250" cy="219" r="65" fill="#78e6bf" fill-opacity=".12" stroke="#78e6bf" stroke-width="3" stroke-dasharray="8 6"/>
-  <path d="M250 157 217 267h66z" fill="none" stroke="#f4f7f6" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Four SVG units per pixel. The ship extends one radius forward and
+       backward, with a half-width of radius / 1.5 at the base. -->
+  <defs>
+    <clipPath id="ship"><circle cx="216" cy="296" r="80"/></clipPath>
+  </defs>
+  <circle cx="440" cy="296" r="160" fill="#9ccaff" fill-opacity=".12" stroke="#9ccaff" stroke-width="3"/>
+  <circle cx="216" cy="296" r="80" fill="#78e6bf" fill-opacity=".12" stroke="#78e6bf" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="440" cy="296" r="160" fill="#f4f7f6" clip-path="url(#ship)"/>
+  <path d="M216 216 162.67 376H269.33z" fill="none" stroke="#f4f7f6" stroke-width="3" stroke-linejoin="round"/>
 
-  <g class="line">
-    <path d="M250 219h-65"/>
-    <path class="signal" d="M390 219h95"/>
-  </g>
-  <text class="mint" x="162" y="227">65</text>
-  <text class="blue" x="511" y="227">95</text>
-  <path class="guide" d="M250 219v118m140-118v118"/>
-  <circle class="mint" cx="250" cy="219" r="6"/>
-  <circle class="blue" cx="390" cy="219" r="6"/>
-  <path d="M250 345h37m66 0h37m-140-9v18m140-18v18" stroke="#c4ced2" stroke-width="2"/>
-  <text class="heading" x="320" y="354">140</text>
+  <text class="heading" x="285" y="165">4 px</text>
+  <path d="M285 178v57l5 27" fill="none" stroke="#f4f7f6" stroke-width="2"/>
+  <path class="line" d="M216 296h-80"/>
+  <path class="line signal" d="M440 296h160"/>
+  <text class="mint" x="89" y="304">20 px</text>
+  <text class="blue" x="514" y="280">40 px</text>
+  <path class="guide" d="M216 296v118m224-118v118"/>
+  <circle class="mint" cx="216" cy="296" r="6"/>
+  <circle class="blue" cx="440" cy="296" r="6"/>
+  <path d="M216 422h62m100 0h62m-224-9v18m224-18v18" stroke="#c4ced2" stroke-width="2"/>
+  <text class="heading" x="328" y="431">56 px</text>
 
-  <rect class="greenPanel" x="20" y="402" width="600" height="110" rx="14"/>
-  <text class="heading mint" x="320" y="446">Collision   ·   140 ≤ 65 + 95</text>
-  <text x="320" y="484">The circles overlap. The ship still looks clear.</text>
+  <rect class="greenPanel" x="20" y="482" width="600" height="110" rx="14"/>
+  <text class="heading mint" x="320" y="526">Collision · 56 ≤ 20 + 40</text>
+  <text x="320" y="564">The circles overlap. The ship still looks clear.</text>
 </svg>

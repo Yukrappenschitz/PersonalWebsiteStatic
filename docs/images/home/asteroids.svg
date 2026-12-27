@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="154" viewBox="0 0 360 154"
+     role="img" aria-labelledby="title description">
+  <title id="title">Asteroids</title>
+  <desc id="description">The ship fires at a large asteroid. Two smaller, faster pieces fly off in different directions.</desc>
+  <style>
+    text { font: bold 19px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #9ccaff; }
+  </style>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1" fill="#2a383c"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="154" fill="#101417"/>
+  <rect width="360" height="114" fill="url(#dots)"/>
+  <g class="line">
+    <path d="M36 35l66 22-66 22z" fill="#152b27"/>
+    <path d="M15 57h13m-6-10h6m-6 20h6"/>
+    <circle cx="184" cy="57" r="31" fill="#152b27"/>
+    <path d="M184 26l-9 22 17 12-13 27"/>
+    <path class="blue" d="M223 52l50-25-12-3m12 3-5 11M223 62l50 25-12 3m12-3-5-11"/>
+    <g class="blue" fill="#182733">
+      <circle cx="305" cy="28" r="20"/>
+      <circle cx="305" cy="86" r="20"/>
+    </g>
+  </g>
+  <g fill="#f4f7f6">
+    <circle cx="118" cy="57" r="4"/>
+    <circle cx="138" cy="57" r="4"/>
+  </g>
+  <text x="63" y="137">Ship</text>
+  <text x="184" y="137">Asteroid</text>
+  <text x="305" y="137">Split</text>
+</svg>
