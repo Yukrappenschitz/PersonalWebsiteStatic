@@ -5,11 +5,13 @@
 
 This is my first attempt at building a personal website and portfolio. The pages are written in Markdown and share an HTML template. I host the finished website on GitHub Pages.
 
-I wrote my own [static site generator](/projects/site-generator/) and Markdown parser in Python. For matters of desktop and mobile design, I consult my tribunal of AI agents, presided over by First Counsel Gemini the Gracious, Sir Claude the Conniving and Emperor Codex the Clever.
+I wrote my own [static site generator](/projects/site-generator/) and Markdown parser in Python.
 
-Qwen the Quick-Witted serves as court jester.
+For matters of desktop and mobile design, I consult my tribunal of AI agents, presided over by First Regent Gemini the Grim, Field Marshal Claude the Conniving and King Codex the Contrary. Qwen the Quick-Witted serves as court jester.
 
-I check the results and occasionally overrule the tribunal. They do the CSS fiddling.
+I check the results and occasionally overrule the tribunal. They do the CSS fiddling whilst I rule with an iron fist.
+
+I’m particularly prickly about their foibles. A little trepidation, I find, keeps the council acting in my best interests.
 
 Eventually, I’d like to turn this into a dynamic website.
 
