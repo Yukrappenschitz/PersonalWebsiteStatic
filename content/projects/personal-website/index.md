@@ -7,7 +7,7 @@ This is my first attempt at building a personal website and portfolio. The pages
 
 I wrote my own [static site generator](/projects/site-generator/) and Markdown parser in Python.
 
-For matters of desktop and mobile design, I consult my tribunal of AI agents, presided over by First Regent Gemini the Grim, Field Marshal Claude the Capricious and King Codex the Calculating. Qwen the Quick-Witted serves as court jester.
+For matters of desktop and mobile design, I consult my tribunal of AI agents, consisting of First Regent Gemini the Grim, Field Marshal Claude the Capricious and King Codex the Calculating. Qwen the Quick-Witted serves as court jester.
 
 I check the results and occasionally overrule the tribunal. They till, harvest and work the CSS fields whilst I rule over with an iron fist.
 
