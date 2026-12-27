@@ -3,9 +3,9 @@
 ![Markdown supplies the content, HTML gives it structure and CSS controls the layout. My Python generator builds the portfolio and GitHub Pages hosts it.](/images/personal-website/portfolio-overview.svg)
 [View the portfolio overview at full size](/images/personal-website/portfolio-overview.svg)
 
-This is my first attempt at building a personal website and portfolio. I tell the AI agents how I want things to look on desktop and mobile, check the results and ask for changes. They do the actual CSS fiddling.
+This is my first attempt at building a personal website and portfolio. The pages are written in Markdown and share an HTML template. I host the finished website on GitHub Pages.
 
-I wrote my own [static site generator](/projects/site-generator/) and Markdown parser in Python. The pages are written in Markdown and share an HTML template. I host the finished website on GitHub Pages.
+I wrote my own [static site generator](/projects/site-generator/) and Markdown parser in Python. I tell the AI agents how I want things to look on desktop and mobile, check the results and ask for changes. They do the actual CSS fiddling.
 
 Eventually, I’d like to turn this into a dynamic website.
 
