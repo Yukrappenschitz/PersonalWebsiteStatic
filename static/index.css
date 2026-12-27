@@ -121,13 +121,18 @@ main:has(img[src$="/chip.svg"]) { margin-top: 1rem; }
 p:first-child:has(> img[src$="/images/memes/matrix-pooh.jpg"]) { max-width: none; margin: 0; }
 img[src$="/chip.svg"], img[src$="/images/memes/horse-smirk.jpg"] {
   float: left;
-  width: min(14%, 9rem);
   margin: 0 3% 0.5rem 0;
 }
+img[src$="/chip.svg"] { width: min(14%, 9rem); }
 /* Keep the horse’s face in view without the wide bars on either side. */
 img[src$="/images/memes/horse-smirk.jpg"] {
+  width: min(16%, 10.5rem);
   aspect-ratio: 4 / 5;
   object-fit: cover;
+}
+/* Keep the second intro paragraph aligned past the bottom of the horse. */
+main:has(img[src$="/images/memes/horse-smirk.jpg"]) h1 + p + p {
+  display: flow-root;
 }
 img[src$="/images/memes/matrix-pooh.jpg"] {
   float: right;
