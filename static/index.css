@@ -91,8 +91,16 @@ h1:has(+ p > img[src$="/ai-agent-overview.svg"]) {
 h1:has(+ p > img[src$="/generator-overview.svg"]) {
   --card-diagram: url("images/home/site-generator.svg");
 }
+h1:has(+ p > img[src$="/portfolio-overview.svg"]) {
+  --card-diagram: url("images/home/personal-website.svg");
+}
 
-h1:has(+ p > img:is([src$="/home-server-overview.svg"], [src$="/ai-agent-overview.svg"], [src$="/generator-overview.svg"])) {
+h1:has(+ p > img:is(
+  [src$="/home-server-overview.svg"],
+  [src$="/ai-agent-overview.svg"],
+  [src$="/generator-overview.svg"],
+  [src$="/portfolio-overview.svg"]
+)) {
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -241,7 +249,8 @@ img[src$="/images/home/chip-to-apps.svg"] {
 
   p:has(> img[src*="/images/home-server/"]),
   p:has(> img[src*="/images/ai-agent/"][src$=".svg"]),
-  p:has(> img[src*="/images/site-generator/"][src$=".svg"]) {
+  p:has(> img[src*="/images/site-generator/"][src$=".svg"]),
+  p:has(> img[src*="/images/personal-website/"][src$=".svg"]) {
     float: right;
     clear: both;
     width: min(46%, 480px);
@@ -299,7 +308,7 @@ li {
   font-size: 1rem;
 }
 
-/* Homepage cards start with a diagram before the project link. */
+/* Project cards can start with a diagram before the project link. */
 li > img[src*="/images/home/"] {
   width: min(100%, 22rem);
   margin: 0 auto 1rem;

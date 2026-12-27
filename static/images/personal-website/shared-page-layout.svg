@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="598" viewBox="0 0 640 598"
+     role="img" aria-labelledby="title description">
+  <title id="title">One Template, Every Page</title>
+  <desc id="description">The template keeps the same header, navigation and footer. For the Projects page, the generator fills the Title placeholder in the browser tab with Projects. It fills Content inside main with the Projects heading and the list of cards.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .code { font-family: "Liberation Mono", monospace; font-size: 23px; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
+    .greenPanel { fill: #152b27; stroke: #589b87; stroke-width: 1.5; }
+    .bluePanel { fill: #182733; stroke: #557ba0; stroke-width: 1.5; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+  </style>
+
+  <rect width="640" height="598" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">One Template, Every Page</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <rect class="panel" x="20" y="80" width="600" height="498" rx="16"/>
+  <text class="heading" x="110" y="125">Template</text>
+  <text class="heading" x="416" y="125">Projects Page</text>
+
+  <!-- The title placeholder only supplies the page-specific part of the tab. -->
+  <text class="code blue" x="110" y="171">&lt;title&gt;</text>
+  <text x="110" y="201">Per Page</text>
+  <path class="line signal" d="M182 178h42m-8-8 8 8-8 8"/>
+  <rect class="bluePanel" x="232" y="148" width="368" height="62" rx="12"/>
+  <g class="line signal">
+    <rect x="276" y="163" width="46" height="32" rx="4"/>
+    <path d="M276 176h46m-34 0v-6h14v6"/>
+  </g>
+  <text x="452" y="187"><tspan class="blue" font-weight="bold">Projects</tspan> · A.S.C. …</text>
+
+  <!-- Navigation is part of the shared header. -->
+  <text class="code mint" x="110" y="268">&lt;header&gt;</text>
+  <text x="110" y="298">Shared</text>
+  <path class="line" d="M182 275h42m-8-8 8 8-8 8"/>
+  <rect class="greenPanel" x="232" y="224" width="368" height="102" rx="12"/>
+  <text class="heading" x="416" y="264">A.S.C. Personal Website</text>
+  <text class="mint" x="416" y="303">Navigation</text>
+
+  <!-- The main heading comes from the Markdown along with the cards. -->
+  <text class="code blue" x="110" y="396">&lt;main&gt;</text>
+  <text x="110" y="426">Per Page</text>
+  <path class="line signal" d="M182 403h42m-8-8 8 8-8 8"/>
+  <rect class="bluePanel" x="232" y="340" width="368" height="126" rx="12"/>
+  <text class="heading blue" x="416" y="376">Projects</text>
+  <g fill="#101417" stroke="#557ba0" stroke-width="1.5">
+    <rect x="264" y="390" width="94" height="25" rx="5"/>
+    <rect x="369" y="390" width="94" height="25" rx="5"/>
+    <rect x="474" y="390" width="94" height="25" rx="5"/>
+    <rect x="264" y="425" width="94" height="25" rx="5"/>
+    <rect x="369" y="425" width="94" height="25" rx="5"/>
+    <rect x="474" y="425" width="94" height="25" rx="5"/>
+  </g>
+
+  <text class="code mint" x="110" y="512">&lt;footer&gt;</text>
+  <text x="110" y="542">Shared</text>
+  <path class="line" d="M182 519h42m-8-8 8 8-8 8"/>
+  <rect class="greenPanel" x="232" y="480" width="368" height="78" rx="12"/>
+  <text class="mint" x="416" y="527">Back to Top</text>
+</svg>
