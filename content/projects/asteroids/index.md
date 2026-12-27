@@ -24,7 +24,7 @@ I’ve set its speed to 200 pixels per second. Delta time, or `dt`, is the time 
 
 At 60 frames per second, the ship moves about 3.3 pixels per frame. Drop that to 30 and it moves twice as far each frame. Either way, if I hold down W for a second, the ship travels roughly 200 pixels.
 
-## How I organized the game objects
+## Game Objects
 
 ![Player, Asteroid and Shot all inherit position, velocity, radius and collision detection from CircleShape, which in turn inherits from Pygame’s Sprite class.](/images/asteroids/game-objects.svg)
 [View the game object diagram at full size](/images/asteroids/game-objects.svg)
