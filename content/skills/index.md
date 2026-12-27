@@ -29,7 +29,7 @@
 
 - **Linux** Ubuntu LTS, Omarchy, Debian
 - **Other Environments** Windows, WSL2, macOS
-- **Virtualization** Proxmox VE, Virtual Machines, LXC Containers
+- **Virtualization** Proxmox VE, Virtual Machines, LXC Containers, Docker
 - **Storage and Backups** OpenMediaVault, Proxmox Backup Server, Restic
 - **File Sync** Syncthing, Rclone
 - **Cloud and Networking** Google Cloud, Google Colab, Tailscale, SMB

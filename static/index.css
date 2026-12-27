@@ -47,8 +47,9 @@ nav {
   font-size: 1rem;
 }
 
-/* Match the About and Skills buttons to the navigation. */
-header a, p > a:is([href$="/about/"], [href$="/skills/"]) {
+/* Match the About, Skills and project title buttons to the navigation. */
+header a, p > a:is([href$="/about/"], [href$="/skills/"]),
+li > img[src*="/images/home/"] + a {
   display: inline-block;
   color: var(--mint);
   text-decoration: none;
@@ -60,7 +61,8 @@ header a, p > a:is([href$="/about/"], [href$="/skills/"]) {
 }
 
 header a:is(:hover, :focus-visible),
-p > a:is([href$="/about/"], [href$="/skills/"]):is(:hover, :focus-visible) {
+p > a:is([href$="/about/"], [href$="/skills/"]):is(:hover, :focus-visible),
+li > img[src*="/images/home/"] + a:is(:hover, :focus-visible) {
   color: var(--background);
   background: var(--mint);
   border-color: var(--mint);
@@ -97,13 +99,17 @@ h1:has(+ p > img[src$="/portfolio-overview.svg"]) {
 h1:has(+ p > img[src$="/asteroids-overview.svg"]) {
   --card-diagram: url("images/home/asteroids.svg");
 }
+h1:has(+ p > img[src$="/bookbot-frankenstein-report.png"]) {
+  --card-diagram: url("images/home/bookbot.svg");
+}
 
 h1:has(+ p > img:is(
   [src$="/home-server-overview.svg"],
   [src$="/ai-agent-overview.svg"],
   [src$="/generator-overview.svg"],
   [src$="/portfolio-overview.svg"],
-  [src$="/asteroids-overview.svg"]
+  [src$="/asteroids-overview.svg"],
+  [src$="/bookbot-frankenstein-report.png"]
 )) {
   display: flex;
   flex-direction: column;
@@ -137,47 +143,90 @@ p:has(> a[href$="/StaticSiteGenerator"] + a) {
 }
 
 /* Keep the homepage introduction compact above the project cards. */
-main:has(img[src$="/chip.svg"]) { margin-top: 1rem; }
-p:first-child:has(> img[src$="/images/memes/matrix-pooh.jpg"]) { max-width: none; margin: 0; }
+main:has(img[src$="/chip.svg"]) { margin-block: 1rem 1.25rem; }
+p:first-child:has(> img[src$="/images/memes/horse-smirk.jpg"]) { max-width: none; margin: 0; }
 img[src$="/chip.svg"], img[src$="/images/memes/horse-smirk.jpg"] {
   float: left;
   margin: 0 3% 0.5rem 0;
 }
 img[src$="/chip.svg"] { width: min(14%, 9rem); }
-/* Keep the horse’s face in view without the wide bars on either side. */
+/* The horse occupies the middle ~1140 × 1440 pixels of the wide JPEG. */
 img[src$="/images/memes/horse-smirk.jpg"] {
   width: min(16%, 10.5rem);
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 7 / 9;
   object-fit: cover;
 }
-/* Keep the second intro paragraph aligned past the bottom of the horse. */
-main:has(img[src$="/images/memes/horse-smirk.jpg"]) h1 + p + p {
-  display: flow-root;
-}
-/* Stack Pooh and the kitten along one edge of the introduction. */
-img[src$="/images/memes/matrix-pooh.jpg"],
-img[src$="/images/memes/kitten-on-demon-throne.jpg"] {
-  float: right;
-  clear: right;
-  margin-left: 3%;
-}
-img[src$="/images/memes/matrix-pooh.jpg"] {
-  width: min(26%, 13.5rem);
-  margin-bottom: 0.75rem;
-}
-img[src$="/images/memes/kitten-on-demon-throne.jpg"] {
-  width: min(23%, 12rem);
-}
-main:has(img[src$="/images/memes/horse-smirk.jpg"]) h1 + p + p + p { clear: left; }
 p:first-child + h1 {
   font-size: clamp(1.875rem, 3vw, 2.25rem);
   margin-bottom: 0.5rem;
 }
 main:has(img[src$="/chip.svg"]) p:not(:first-child) {
-  max-width: 78ch;
+  max-width: none;
   font-size: 1rem;
   line-height: 1.5;
   margin: 0.5rem 0;
+}
+main:has(img[src$="/chip.svg"]) h2 ~ p:not(:first-child) {
+  max-width: 78ch;
+}
+
+/* Match the horse to the heading and both paragraphs as the text wraps.
+   On phones the text can flow below the smaller, floated image. */
+@media (min-width: 52rem) {
+  main > div:has(> p:first-child > img[src$="/horse-smirk.jpg"]) {
+    display: grid;
+    grid-template-columns: 16% 1fr min(30%, 18rem);
+    column-gap: 3%;
+    grid-auto-flow: row dense;
+
+    & > * { grid-column: 1 / -1; }
+    & > p:first-child {
+      grid-area: 1 / 1 / 4 / 2;
+      position: relative;
+      overflow: hidden;
+      border-radius: 0.75rem;
+    }
+    /* Crop vertically when the intro is shorter than the portrait. */
+    & > p:first-child img {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      width: 100%;
+      min-height: 100%;
+      margin: 0;
+    }
+    & > :is(h1, h1 + p, h1 + p + p) {
+      grid-column: 2 / -1;
+      margin: 0;
+    }
+    & > h1 + p { margin-block: 0.5rem; }
+
+    /* Grid margins don't collapse between adjacent sections. */
+    & > ul { margin: 1rem 0 0; }
+    & > h2 + ul { margin-top: 0.5rem; }
+
+    /* Keep the Future Goals artwork on either side of the text. */
+    & > p:has(> img[src$="/chip-to-apps.svg"]) {
+      grid-column: 3;
+      grid-row: span 2;
+      width: auto;
+      margin: 0;
+    }
+    & > p:has(> img[src$="/chip.svg"]) {
+      grid-column: 1;
+      margin: 0;
+    }
+    & > p > img[src$="/chip.svg"] { width: min(100%, 9rem); }
+    & > p:has(> img[src$="/chip.svg"]) + p {
+      grid-column: 2;
+      margin-top: 0;
+    }
+    & > p:has(> img[src$="/chip.svg"]) + p + p {
+      grid-column: 1 / 3;
+      margin-block: 0;
+    }
+  }
 }
 main:has(img[src$="/chip.svg"]) h2 {
   margin: 1.25rem 0 0.5rem;
@@ -187,6 +236,10 @@ main:has(img[src$="/chip.svg"]) h2 {
 main:has(img[src$="/chip.svg"]) h2:first-of-type {
   margin-top: 1rem;
 }
+main:has(img[src$="/chip.svg"]) h2:has(+ p > img[src$="/chip-to-apps.svg"]) {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
 
 /* Keep the homepage buttons together when there’s room for both. */
 main:has(img[src$="/chip.svg"]) p:has(> a[href$="/about/"] + a[href$="/skills/"]) {
@@ -195,7 +248,7 @@ main:has(img[src$="/chip.svg"]) p:has(> a[href$="/about/"] + a[href$="/skills/"]
   flex-wrap: wrap;
   gap: 0.75rem 1.5rem;
   max-width: none;
-  margin-block: 1.25rem;
+  margin: 1.25rem 0 0;
   padding-top: 1.25rem;
   border-top: 1px solid var(--line);
 }
@@ -249,17 +302,20 @@ img[src$="/images/home/chip-to-apps.svg"] {
 
 /* Keep project diagrams beside their text in narrower windows. */
 @media (min-width: 44rem) {
-  main:has(img[src$="/chip.svg"]) p:has(> img[src$="/images/home/chip-to-apps.svg"]) {
-    float: right;
-    clear: right;
-    width: clamp(15rem, 34%, 18rem);
-    margin: 0 0 0 4%;
+  @media (width < 52rem) {
+    main:has(img[src$="/chip.svg"]) p:has(> img[src$="/images/home/chip-to-apps.svg"]) {
+      float: right;
+      clear: right;
+      width: clamp(15rem, 34%, 18rem);
+      margin: 0 0 0 4%;
+    }
   }
 
   img[src$="/images/home/chip-to-apps.svg"] { margin-top: 0; }
 
   p:has(> img[src*="/images/home-server/"]),
   p:has(> img[src*="/images/asteroids/"]),
+  p:has(> img[src*="/images/bookbot/"]),
   p:has(> img[src*="/images/ai-agent/"][src$=".svg"]),
   p:has(> img[src*="/images/site-generator/"][src$=".svg"]),
   p:has(> img[src*="/images/personal-website/"][src$=".svg"]) {
@@ -294,12 +350,6 @@ img[src$="/images/home/chip-to-apps.svg"] {
 
   /* Keep wide terminal screenshots clear of the overview. */
   p:has(> img[src*="/images/"]) { clear: both; }
-
-  /* BookBot’s short introduction leaves room for the screenshot beside the diagram. */
-  p:has(> img[src*="/images/bookbot/"][src$=".png"]) {
-    clear: none;
-    display: flow-root;
-  }
 }
 
 /* Project and contact cards come from Markdown lists. */
@@ -320,6 +370,30 @@ li {
   font-size: 1rem;
 }
 
+/* Keep Pooh between the tribunal cards in both reading orders. */
+ul:has(> li > img[src$="/matrix-pooh.jpg"]) {
+  clear: both;
+  grid-template-columns: 1fr;
+
+  @media (min-width: 56rem) {
+    grid-template-columns: 1fr min(18%, 12rem) 1fr;
+  }
+
+  & > li:not(:has(img)) {
+    padding: 1rem 1.2rem;
+    line-height: 1.5;
+    border-top: 2px solid var(--mint);
+  }
+
+  & > li:has(img) {
+    place-self: center;
+    width: min(100%, 12rem);
+    background: none;
+    border: none;
+    padding: 0;
+  }
+}
+
 /* Project cards can start with a diagram before the project link. */
 li > img[src*="/images/home/"] {
   width: min(100%, 22rem);
@@ -333,6 +407,14 @@ li > a:first-of-type {
   line-height: 1.4;
   margin-bottom: 0.7rem;
   text-decoration: none;
+}
+
+li > img[src*="/images/home/"] + a {
+  display: block;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  text-wrap: balance;
 }
 
 li > a:first-of-type::after { content: " →"; }
@@ -395,8 +477,6 @@ li:has(> b:first-child) {
   header a { padding-inline: 0.65rem; }
   img[src$="/chip.svg"] { display: none; }
   img[src$="/images/memes/horse-smirk.jpg"] { width: 18%; }
-  img[src$="/images/memes/matrix-pooh.jpg"],
-  img[src$="/images/memes/kitten-on-demon-throne.jpg"] { width: min(27%, 6rem); }
   body { font-size: 1rem; }
   footer { gap: 0.5rem; font-size: 0.85rem; }
 }

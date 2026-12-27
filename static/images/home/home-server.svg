@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="154" viewBox="0 0 360 154"
      role="img" aria-labelledby="title description">
   <title id="title">Home Server</title>
-  <desc id="description">My devices connect to my Proxmox server for backups and services.</desc>
+  <desc id="description">My devices access services on my Proxmox VE server, which sends encrypted backups off-site.</desc>
   <style>
     text { font: bold 19px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
     .line { fill: none; stroke: #78e6bf; stroke-width: 2.8; stroke-linejoin: round; stroke-linecap: round; }
@@ -32,6 +32,6 @@
     </g>
   </g>
   <text x="59" y="126">Devices</text>
-  <text x="180" y="116" style="fill:#78e6bf">Proxmox<tspan x="180" dy="21">Server</tspan></text>
-  <text x="294" y="116">Backups<tspan x="294" dy="21">and Services</tspan></text>
+  <text x="180" y="116" style="fill:#78e6bf">Proxmox VE<tspan x="180" dy="21">&amp; Services</tspan></text>
+  <text x="294" y="116">Off-Site<tspan x="294" dy="21">Backups</tspan></text>
 </svg>
