@@ -139,6 +139,13 @@ img[src$="/images/memes/matrix-pooh.jpg"] {
   width: min(32%, 21rem);
   margin: 0 0 0.75rem 3%;
 }
+/* Start the curses paragraph and its kitten together below the horse. */
+p:has(> img[src$="/images/memes/kitten-on-demon-throne.jpg"]) { clear: left; }
+img[src$="/images/memes/kitten-on-demon-throne.jpg"] {
+  float: left;
+  width: min(34%, 10.5rem);
+  margin: 0 3% 0.5rem 0;
+}
 p:first-child + h1 {
   font-size: clamp(1.875rem, 3vw, 2.25rem);
   margin-bottom: 0.5rem;

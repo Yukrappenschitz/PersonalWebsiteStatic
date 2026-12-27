@@ -7,6 +7,7 @@ My name is Ahmad, and I’m currently self-studying computer science, working to
 
 This is my first attempt at building a personal website and portfolio, which I started as a learning project. A lot of what I know comes from building smaller versions of things I use and figuring out how they work behind the scenes.
 
+![A tiny white kitten sits on a horned throne surrounded by flames.](/images/memes/kitten-on-demon-throne.jpg)
 I also cast ghoulish and ghastly curses upon particularly stubborn software bugs. When the dark arts fail me, I consult my tribunal, presided over by First Counsel Gemini the Gracious, Sir Claude the Conniving and Emperor Codex the Clever.
 
 ## Future Goal
