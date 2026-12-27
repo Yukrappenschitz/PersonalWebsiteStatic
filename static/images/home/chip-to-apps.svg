@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360"
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="408" viewBox="0 0 480 408"
      role="img" aria-labelledby="title description">
   <title id="title">From a Chip to Applications</title>
-  <desc id="description">I want to build a system on a chip and write the microcode, operating system and applications that run on it.</desc>
+  <desc id="description">I want to build a system on a chip and write its microcode, operating system and applications. The operating system includes the kernel, drivers and file systems.</desc>
   <style>
     text { font: bold 24px Arial, "Liberation Sans", sans-serif; fill: #f4f7f6; }
+    .components text { font-weight: normal; fill: #c4ced2; }
     .line { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
     .mint { color: #78e6bf; fill: #152b27; }
     .blue { color: #9ccaff; fill: #182733; }
@@ -20,12 +21,12 @@
       <circle cx="236" r="4" fill="currentColor"/>
     </g>
   </defs>
-  <rect width="480" height="360" fill="#101417"/>
-  <rect width="224" height="360" fill="url(#dots)"/>
-  <path d="M26 56v240M206 56v240" stroke="#43545c" stroke-width="2" stroke-dasharray="5 6"/>
+  <rect width="480" height="408" fill="#101417"/>
+  <rect width="224" height="408" fill="url(#dots)"/>
+  <path d="M26 54v288M206 54v288" stroke="#43545c" stroke-width="2" stroke-dasharray="5 6"/>
 
   <!-- Build up from the chip so each layer overlaps the one below it. -->
-  <g class="mint" transform="translate(0 294)">
+  <g class="mint" transform="translate(0 342)">
     <path class="line" d="M44 21l-10 5m28 3-10 5m28 2-10 5m28 3-10 5m100-28 10 5m-28 3 10 5m-28 2 10 5m-28 3 10 5"/>
     <use href="#layer"/>
     <g transform="matrix(1 .42 -1 .42 116 -23)" fill="currentColor">
@@ -33,11 +34,11 @@
       <rect y="34" width="54" height="20" opacity=".8"/>
     </g>
   </g>
-  <g class="blue" transform="translate(0 214)">
+  <g class="blue" transform="translate(0 246)">
     <use href="#layer"/>
     <path class="line" stroke-width="4" d="M75 0h13m9 0h16m9 0h5m9 0h21M96-10h6m9 0h25M96 10h16m9 0h15"/>
   </g>
-  <g class="mint" transform="translate(0 134)">
+  <g class="mint" transform="translate(0 150)">
     <use href="#layer"/>
     <path class="line" d="M87-9l12 9-12 9m22 0h16m-10-16h30m-30 8h21"/>
   </g>
@@ -49,7 +50,14 @@
     </g>
   </g>
   <text x="253" y="62">Applications</text>
-  <text x="253" y="142">Operating System</text>
-  <text x="253" y="222">Microcode</text>
-  <text x="253" y="302">System on a Chip</text>
+  <!-- The kernel, drivers and file systems belong to the same OS layer. -->
+  <text x="253" y="120">Operating System</text>
+  <path class="line" color="#78e6bf" d="M236 150v-38h9M257 132v71h13m-13-30h13m-13-30h13"/>
+  <g class="components">
+    <text x="281" y="151">Kernel</text>
+    <text x="281" y="181">Drivers</text>
+    <text x="281" y="211">File Systems</text>
+  </g>
+  <text x="253" y="254">Microcode</text>
+  <text x="253" y="350">System on a Chip</text>
 </svg>

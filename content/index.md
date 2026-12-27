@@ -10,7 +10,7 @@ I also cast ghoulish and ghastly curses upon particularly stubborn software bugs
 
 ## Future Goal
 
-![My goal is to build a system on a chip, write its microcode and build an operating system and applications on top of it.](/images/home/chip-to-apps.svg)
+![My planned stack starts with a system on a chip and microcode. The operating system includes the kernel, drivers and file systems, with applications running on top.](/images/home/chip-to-apps.svg)
 
 In the future, I want to set up a hobby chip fab in a garage or a rented space. I’d like to design and fabricate my own system on a chip (SoC) using older fabrication equipment and tools that I can scrounge up from equipment sales alongside some simpler tooling that I even have a chance of making myself.
 
