@@ -36,7 +36,7 @@ Checked the Proxmox host configuration archive against its saved checksum and op
 
 ## Monitoring and alerts
 
-![The Proxmox host checks Grafana and Beszel. Beszel also watches the container running Prometheus and Grafana. Grafana has host alert rules, Beszel sends Discord and Gmail alerts, and backup notifications arrive by email.](/images/home-server/home-server-monitoring.svg)
+![On the Proxmox host, systemd services check Grafana and Beszel. Beszel runs in the Node-Wide Monitoring LXC and also watches the Host Monitoring LXC running Prometheus and Grafana. Grafana has host alert rules, Beszel sends Discord and Gmail alerts, and backup notifications arrive by email.](/images/home-server/home-server-monitoring.svg)
 [View the monitoring and alerts diagram at full size](/images/home-server/home-server-monitoring.svg)
 
 If I can’t reach a service, I want to know whether it went down or the whole server did.
