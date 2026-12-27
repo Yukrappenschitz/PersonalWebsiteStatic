@@ -39,6 +39,6 @@ Even the diagram for this section moves. On a wide screen it’s off to the righ
 
 ## What’s next for the site?
 
-New projects will show up here while they’re still in progress. I’ll update the write-ups as I go and keep tweaking the layout and navigation so everything’s easy to find.
+I’ll update the write-ups and projects as I go and keep tweaking the layout and navigation so everything’s easy to find.
 
 [All projects →](/projects/)
