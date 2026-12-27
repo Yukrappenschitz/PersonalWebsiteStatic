@@ -10,6 +10,8 @@ I also cast ghoulish and ghastly curses upon particularly stubborn software bugs
 
 ## Future Goal
 
+![My goal is to build a system on a chip, write its microcode and build an operating system and applications on top of it.](/images/home/chip-to-apps.svg)
+
 In the future, I want to set up a hobby chip fab in a garage or a rented space. I’d like to design and fabricate my own system on a chip (SoC) using older fabrication equipment and tools that I can scrounge up from equipment sales alongside some simpler tooling that I even have a chance of making myself.
 
 I want to write the microcode for the chip and build a small operating system from scratch, right down to the kernel, drivers and file systems. I’d like to write my own programming language and applications, too. Mostly, I want to understand how all these things that seem to run on fairy dust, math, boolean logic, sacrifices to the Machine God (joking ofc, praise be to the Omnissiah) and miracles actually work.
@@ -18,8 +20,8 @@ I want to write the microcode for the chip and build a small operating system fr
 
 ## Selected projects
 
-- [Home Server](/projects/home-server/) I turned an old PC into a home server using Proxmox VE. I set up network storage, remote access, monitoring and alerts. I also automated off-site backups and tested restoring them.
-- [AI Coding Agent and Harness](/projects/ai-agent/) I built a terminal-based AI coding agent and wrote a Python harness that lets it read and edit files, run scripts and attempt to fix bugs. [View on GitHub](https://github.com/Yukrappenschitz/BuildAnAIAgent)
-- [Static Site Generator](/projects/site-generator/) I wrote my own static site generator and Markdown parser in Python, along with unit tests and build scripts. You’re looking at the result. [View on GitHub](https://github.com/Yukrappenschitz/StaticSiteGenerator)
+- ![My devices connect to a Proxmox server with encrypted off-site backups.](/images/home/home-server.svg) [Home Server](/projects/home-server/) I turned an old PC into a home server using Proxmox VE. I set up network storage, remote access, monitoring and alerts. I also automated off-site backups and tested restoring them.
+- ![The model requests tools through my Python harness and gets the results back.](/images/home/ai-agent.svg) [AI Coding Agent and Harness](/projects/ai-agent/) I built a terminal-based AI coding agent and wrote a Python harness that lets it read and edit files, run scripts and attempt to fix bugs. [View on GitHub](https://github.com/Yukrappenschitz/BuildAnAIAgent)
+- ![My Python generator turns Markdown into HTML.](/images/home/site-generator.svg) [Static Site Generator](/projects/site-generator/) I wrote my own static site generator and Markdown parser in Python, along with unit tests and build scripts. You’re looking at the result. [View on GitHub](https://github.com/Yukrappenschitz/StaticSiteGenerator)
 
 [All projects →](/projects/)

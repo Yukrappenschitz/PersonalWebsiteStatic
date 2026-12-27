@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360"
+     role="img" aria-labelledby="title description">
+  <title id="title">From a Chip to Applications</title>
+  <desc id="description">I want to build a system on a chip and write the microcode, operating system and applications that run on it.</desc>
+  <style>
+    text { font: bold 24px Arial, "Liberation Sans", sans-serif; fill: #f4f7f6; }
+    .line { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+    .mint { color: #78e6bf; fill: #152b27; }
+    .blue { color: #9ccaff; fill: #182733; }
+  </style>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.2" fill="#2a383c"/>
+    </pattern>
+    <!-- Each layer has two faces and a trace leading out to its label. -->
+    <g id="layer" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M26 0v13l90 38 90-38V0" fill="#101417"/>
+      <path d="M26 0l90-38 90 38-90 38z"/>
+      <path d="M116 38v13M206 0h30"/>
+      <circle cx="236" r="4" fill="currentColor"/>
+    </g>
+  </defs>
+  <rect width="480" height="360" fill="#101417"/>
+  <rect width="224" height="360" fill="url(#dots)"/>
+  <path d="M26 56v240M206 56v240" stroke="#43545c" stroke-width="2" stroke-dasharray="5 6"/>
+
+  <!-- Build up from the chip so each layer overlaps the one below it. -->
+  <g class="mint" transform="translate(0 294)">
+    <path class="line" d="M44 21l-10 5m28 3-10 5m28 2-10 5m28 3-10 5m100-28 10 5m-28 3 10 5m-28 2 10 5m-28 3 10 5"/>
+    <use href="#layer"/>
+    <g transform="matrix(1 .42 -1 .42 116 -23)" fill="currentColor">
+      <rect width="30" height="30"/><rect x="34" width="20" height="30" opacity=".6"/>
+      <rect y="34" width="54" height="20" opacity=".8"/>
+    </g>
+  </g>
+  <g class="blue" transform="translate(0 214)">
+    <use href="#layer"/>
+    <path class="line" stroke-width="4" d="M75 0h13m9 0h16m9 0h5m9 0h21M96-10h6m9 0h25M96 10h16m9 0h15"/>
+  </g>
+  <g class="mint" transform="translate(0 134)">
+    <use href="#layer"/>
+    <path class="line" d="M87-9l12 9-12 9m22 0h16m-10-16h30m-30 8h21"/>
+  </g>
+  <g class="blue" transform="translate(0 54)">
+    <use href="#layer"/>
+    <g transform="matrix(1 .42 -1 .42 116 -22)" fill="currentColor">
+      <rect width="23" height="23" rx="5"/><rect x="29" width="23" height="23" rx="5" opacity=".7"/>
+      <rect y="29" width="23" height="23" rx="5" opacity=".7"/><rect x="29" y="29" width="23" height="23" rx="5"/>
+    </g>
+  </g>
+  <text x="253" y="62">Applications</text>
+  <text x="253" y="142">Operating System</text>
+  <text x="253" y="222">Microcode</text>
+  <text x="253" y="302">System on a Chip</text>
+</svg>

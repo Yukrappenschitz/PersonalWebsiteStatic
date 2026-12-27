@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="154" viewBox="0 0 360 154"
+     role="img" aria-labelledby="title description">
+  <title id="title">AI Coding Agent</title>
+  <desc id="description">My harness executes tool calls and sends the results back to the model.</desc>
+  <style>
+    text { font: bold 19px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 2.8; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #9ccaff; }
+  </style>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1" fill="#2a383c"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="154" fill="#101417"/>
+  <rect width="360" height="108" fill="url(#dots)"/>
+  <path d="M0 74h12l10-10h18m280 0h18l10-10h12" stroke="#386058" stroke-width="2" fill="none"/>
+  <rect x="24" y="29" width="70" height="70" rx="16" fill="#182733" stroke="#557ba0"/>
+  <rect x="140" y="24" width="80" height="80" rx="18" fill="#152b27" stroke="#589b87" stroke-width="2"/>
+  <rect x="266" y="29" width="70" height="70" rx="16" fill="#182733" stroke="#557ba0"/>
+  <g class="line">
+    <!-- Model, Python harness and file tools -->
+    <path class="blue" d="M40 53l19-9 19 9-19 11-19-11M40 75l19-11 19 11-19 9-19-9"/>
+    <g class="blue" fill="#182733">
+      <circle cx="40" cy="53" r="4"/><circle cx="40" cy="75" r="4"/>
+      <circle cx="59" cy="44" r="4"/><circle cx="59" cy="64" r="5"/><circle cx="59" cy="84" r="4"/>
+      <circle cx="78" cy="53" r="4"/><circle cx="78" cy="75" r="4"/>
+    </g>
+    <path d="M102 56h30l-6-6m6 6-6 6M132 72h-30l6-6m-6 6 6 6M228 56h30l-6-6m6 6-6 6M258 72h-30l6-6m-6 6 6 6"/>
+    <rect x="154" y="43" width="52" height="42" rx="5"/>
+    <path d="M154 54h52m-42 9 7 7-7 7m14 0h13"/>
+    <path class="blue" d="M285 42h21l11 11v33h-32zM306 42v11h11m-21 8-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/>
+  </g>
+  <text x="59" y="134">Model</text>
+  <text x="180" y="134" style="fill:#78e6bf">Harness</text>
+  <text x="301" y="134">Tools</text>
+</svg>

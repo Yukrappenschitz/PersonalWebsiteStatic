@@ -106,6 +106,7 @@ main:has(img[src$="/chip.svg"]) h2:first-of-type {
 
 /* Keep the homepage buttons together when there’s room for both. */
 main:has(img[src$="/chip.svg"]) p:has(> a[href$="/about/"] + a[href$="/skills/"]) {
+  clear: both;
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 1.5rem;
@@ -143,14 +144,29 @@ img[src$="/images/asteroids/asteroids-ship-firing.png"] {
   max-width: min(100%, 640px);
 }
 
-img[src*="/images/"] + a {
+p > img[src*="/images/"] + a {
   display: inline-block;
   margin-top: 0.5rem;
   font-size: 1rem;
 }
 
+/* Stack the Future Goal diagram above the text on phones. */
+img[src$="/images/home/chip-to-apps.svg"] {
+  width: min(100%, 22rem);
+  margin: 1rem auto;
+}
+
 /* Keep the Home Server and AI agent diagrams beside their text in narrower windows. */
 @media (min-width: 44rem) {
+  main:has(img[src$="/chip.svg"]) p:has(> img[src$="/images/home/chip-to-apps.svg"]) {
+    float: right;
+    clear: right;
+    width: min(40%, 22rem);
+    margin: 0 0 0 4%;
+  }
+
+  img[src$="/images/home/chip-to-apps.svg"] { margin-top: 0; }
+
   p:has(> img[src*="/images/home-server/"]),
   p:has(> img[src*="/images/ai-agent/"][src$=".svg"]) {
     float: right;
@@ -209,7 +225,13 @@ li {
   font-size: 1rem;
 }
 
-li a:first-child {
+/* Homepage cards start with a diagram before the project link. */
+li > img[src*="/images/home/"] {
+  width: min(100%, 22rem);
+  margin: 0 auto 1rem;
+}
+
+li > a:first-of-type {
   display: block;
   font-size: 1.16rem;
   font-weight: 650;
@@ -218,7 +240,7 @@ li a:first-child {
   text-decoration: none;
 }
 
-li a:first-child::after { content: " →"; }
+li > a:first-of-type::after { content: " →"; }
 li a:hover { text-decoration: underline; }
 li:focus-within { border-color: var(--mint); }
 
