@@ -119,10 +119,10 @@ h1:has(+ p > img:is([src$="/home-server-overview.svg"], [src$="/ai-agent-overvie
 /* Keep the homepage introduction compact above the project cards. */
 main:has(img[src$="/chip.svg"]) { margin-top: 1rem; }
 p:first-child:has(> img[src$="/chip.svg"]) { max-width: none; margin: 0; }
-img[src$="/chip.svg"] { float: left; width: min(14%, 9rem); margin: 0 3% 0.5rem 0; }
+img[src$="/chip.svg"] { float: left; width: min(22%, 14rem); margin: 0 3% 0.5rem 0; }
 img[src$="/images/memes/matrix-pooh.jpg"] {
   float: right;
-  width: min(22%, 13rem);
+  width: min(27%, 18rem);
   margin: 0 0 0.75rem 3%;
 }
 p:first-child + h1 {
@@ -135,6 +135,17 @@ main:has(img[src$="/chip.svg"]) p:not(:first-child) {
   line-height: 1.5;
   margin: 0.5rem 0;
 }
+/* Keep the first two paragraphs between the images on desktop.
+   Start “I also cast…” below the chip, even if Pooh is taller. */
+@media (min-width: 60rem) {
+  main:has(img[src$="/chip.svg"]) h1 + p,
+  main:has(img[src$="/chip.svg"]) h1 + p + p {
+    display: flow-root;
+    max-width: none;
+  }
+}
+main:has(img[src$="/chip.svg"]) h1 + p + p + p { clear: left; }
+
 main:has(img[src$="/chip.svg"]) h2 {
   margin: 1.25rem 0 0.5rem;
   padding-top: 0;
