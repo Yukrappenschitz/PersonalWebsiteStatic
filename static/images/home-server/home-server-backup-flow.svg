@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="818" viewBox="0 0 640 818"
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="790" viewBox="0 0 640 790"
      role="img" aria-labelledby="title description">
-  <title id="title">Backing up the backup server</title>
+  <title id="title">Backing Up the Backup Server</title>
   <desc id="description">Guest backups and the backup server’s operating system follow separate paths. The backup VM stops briefly for a ZFS snapshot of its datastore and restarts before upload. The operating system gets its own archive. Both copies are encrypted and sent off-site. A restore test brings both parts together in an isolated VM to verify the guest backups.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 21px; fill: #c4ced2; text-anchor: middle; }
@@ -13,8 +13,8 @@
     .system { stroke: #9ccaff; }
   </style>
 
-  <rect width="640" height="818" rx="20" fill="#101417"/>
-  <text class="title" x="22" y="49">Backing up the backup server</text>
+  <rect width="640" height="790" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">Backing Up the Backup Server</text>
   <g class="line">
     <path d="M541 44h19l18-18h27m-21 20 8 8h13"/>
     <circle cx="611" cy="26" r="5"/>
@@ -34,15 +34,15 @@
     <path d="M453 111h44m-36 7 5 5-5 5m12 0h9"/>
     <path d="M475 232v37m-8-8 8 8 8-8"/>
   </g>
-  <text class="heading mint" x="165" y="173">Guest backups</text>
-  <text x="165" y="207">VMs and containers</text>
-  <text class="heading blue" x="475" y="173">Operating system</text>
-  <text x="475" y="207">Backup server VM</text>
+  <text class="heading mint" x="165" y="173">Guest Backups</text>
+  <text x="165" y="207">VMs and Containers</text>
+  <text class="heading blue" x="475" y="173">Operating System</text>
+  <text x="475" y="207">Backup Server VM</text>
 
   <!-- Datastore snapshot and separate system archive -->
   <rect class="panel" x="20" y="274" width="290" height="160" rx="14"/>
   <rect class="panel" x="330" y="274" width="290" height="160" rx="14"/>
-  <text class="heading" x="165" y="313">ZFS snapshot</text>
+  <text class="heading" x="165" y="313">ZFS Snapshot</text>
   <path class="line" d="M47 337v62"/>
   <g fill="#78e6bf">
     <circle cx="47" cy="337" r="5"/>
@@ -50,11 +50,11 @@
     <circle cx="47" cy="399" r="5"/>
   </g>
   <g>
-    <text x="66" y="344" style="text-anchor:start">Stop the backup VM</text>
-    <text x="66" y="375" style="text-anchor:start">Snapshot the data</text>
+    <text x="66" y="344" style="text-anchor:start">Stop the Backup VM</text>
+    <text x="66" y="375" style="text-anchor:start">Snapshot the Data</text>
     <text x="66" y="406" style="text-anchor:start">Restart the VM</text>
   </g>
-  <text class="heading" x="475" y="313">System archive</text>
+  <text class="heading" x="475" y="313">System Archive</text>
   <text x="475" y="352">Save the operating</text>
   <text x="475" y="380">system separately from</text>
   <text x="475" y="408">the backup data.</text>
@@ -68,18 +68,17 @@
     <rect x="87" y="540" width="26" height="21" rx="4"/>
     <path d="M93 540v-5a7 7 0 0 1 14 0v5m-7 9v4"/>
   </g>
-  <text class="heading" x="368" y="517">Encrypted off-site copies</text>
+  <text class="heading" x="368" y="517">Encrypted Off-Site Copies</text>
   <text x="368" y="549">restic encrypts both backups.</text>
   <text x="368" y="577">rclone transfers them to cloud storage.</text>
 
   <path class="line" d="M320 598v37m-8-8 8 8 8-8"/>
-  <rect x="20" y="640" width="600" height="158" rx="14" fill="#152b27" stroke="#589b87"/>
+  <rect x="20" y="640" width="600" height="130" rx="14" fill="#152b27" stroke="#589b87"/>
   <g class="line">
-    <path d="M68 709a26 26 0 1 1-1 18m-1-30v14h14"/>
-    <path d="m81 719 8 8 14-17"/>
+    <path d="M68 696a26 26 0 1 1-1 18m-1-30v14h14"/>
+    <path d="m81 706 8 8 14-17"/>
   </g>
-  <text class="heading mint" x="368" y="683">Restore test</text>
-  <text x="368" y="719">I restored the system and datastore,</text>
-  <text x="368" y="747">booted the server in an isolated VM</text>
-  <text x="368" y="775">and verified the NAS snapshots.</text>
+  <text class="heading mint" x="368" y="681">Restore Test</text>
+  <text x="368" y="717">Tested complete backup server failure.</text>
+  <text x="368" y="745">Performed remote recovery from cloud backups.</text>
 </svg>

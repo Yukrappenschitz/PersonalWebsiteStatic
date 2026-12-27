@@ -1,13 +1,13 @@
 # Home Server
 
+![Tailscale connects me to one Proxmox PC. Virtual machines provide NAS and sync services and encrypted off-site backups. Two LXC containers monitor the host and services. I use both VMs and containers for self-hosted apps and experiments.](/images/home-server/home-server-overview.svg)
+[View the server overview at full size](/images/home-server/home-server-overview.svg)
+
 I turned an old PC into a home server using Proxmox VE. I use it to host my NAS, run virtual machines and Linux containers, and experiment with self-hosting various services.
 
 Set up remote access, automated my encrypted off-site backups and tested restoring them. I also configured monitoring and alerts using Prometheus, Grafana and Beszel.
 
 Eventually, I’d like to move over to dedicated server hardware, expand my home lab into a cluster and host more of the services I currently pay for.
-
-![One Proxmox PC hosts file sharing and backup VMs alongside monitoring containers. Tailscale provides remote access.](/images/home-server/home-server-overview.svg)
-[View the server overview at full size](/images/home-server/home-server-overview.svg)
 
 ## My NAS and remote access
 
@@ -19,14 +19,14 @@ Used Tailscale for private, encrypted access to Proxmox, my NAS, other services 
 
 ## Backing up the backup server
 
+![The backup server’s operating system and datastore travel off-site as separate encrypted copies. I restore both in an isolated VM.](/images/home-server/home-server-backup-flow.svg)
+[View the backup and restore diagram at full size](/images/home-server/home-server-backup-flow.svg)
+
 I run Proxmox Backup Server in a second VM to back up my NAS and containers. Two virtual machines still share one very physical PC, though. Some of my files even share a hard drive with their local backups.
 
 For off-site backups, I use a systemd timer to run a script that shuts down the backup VM, takes a ZFS snapshot of its datastore and starts the VM back up. That way I don’t have to leave it offline while restic and rclone send an encrypted copy to Google Drive.
 
 Set up pruning jobs to clear out old snapshots while keeping daily, weekly and monthly copies of my files. Proxmox Backup Server runs garbage collection daily to reclaim unused space.
-
-![The backup server’s operating system and datastore travel off-site as separate encrypted copies. I restore both in an isolated VM.](/images/home-server/home-server-backup-flow.svg)
-[View the backup and restore diagram at full size](/images/home-server/home-server-backup-flow.svg)
 
 ## Testing the off-site backups
 
@@ -35,6 +35,9 @@ I restored the backup server’s operating system and its entire datastore separ
 Checked the Proxmox host configuration archive against its saved checksum and opened files I’d restored from the separate file backups to make sure the contents were intact.
 
 ## Monitoring and alerts
+
+![The Proxmox host checks Grafana and Beszel. Beszel also watches the container running Prometheus and Grafana. Grafana has host alert rules, Beszel sends Discord and Gmail alerts, and backup notifications arrive by email.](/images/home-server/home-server-monitoring.svg)
+[View the monitoring and alerts diagram at full size](/images/home-server/home-server-monitoring.svg)
 
 If I can’t reach a service, I want to know whether it went down or the whole server did.
 

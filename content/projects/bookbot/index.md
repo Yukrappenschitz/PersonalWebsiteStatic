@@ -1,11 +1,14 @@
 # BookBot
 
-I wrote BookBot in Python for my first Boot.dev project. Give it the path to a plain text file on the command line and it’ll count the words and rank the letters by how often they show up.
+![BookBot counts two words in Banana BANANA! and ranks the letters with six a’s, four n’s and two b’s.](/images/bookbot/banana-letter-counts.svg)
+[View the letter counts at full size](/images/bookbot/banana-letter-counts.svg)
 
-[View BookBot on GitHub](https://github.com/Yukrappenschitz/BuildABookBot)
+I wrote BookBot in Python for my first Boot.dev project. Give it the path to a plain text file on the command line and it’ll count the words and rank the letters by how often they show up.
 
 ![BookBot counts 75,767 words in Frankenstein and lists letter frequencies in the terminal.](/images/bookbot/bookbot-frankenstein-report.png)
 [View the Frankenstein report at full size](/images/bookbot/bookbot-frankenstein-report.png)
+
+[View BookBot on GitHub](https://github.com/Yukrappenschitz/BuildABookBot)
 
 ## A very short book
 

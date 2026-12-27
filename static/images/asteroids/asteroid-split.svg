@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="574" viewBox="0 0 640 574"
+     role="img" aria-labelledby="title description">
+  <title id="title">One asteroid becomes two</title>
+  <desc id="description">In this example the two smaller asteroids fly 30 degrees to either side of the original direction. Each travels at 1.2 times the original speed, represented by a 20 percent longer velocity arrow.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; font-size: 24px; fill: #c4ced2; text-anchor: middle; }
+    .title { font-size: 32px; font-weight: bold; fill: #f4f7f6; text-anchor: start; }
+    .heading { font-size: 26px; font-weight: bold; fill: #f4f7f6; }
+    .mint { fill: #78e6bf; }
+    .blue { fill: #9ccaff; }
+    .panel { fill: #171e22; stroke: #43545c; stroke-width: 1.5; }
+    .bluePanel { fill: #182733; stroke: #557ba0; stroke-width: 1.5; }
+    .line { fill: none; stroke: #78e6bf; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { stroke: #9ccaff; }
+    .guide { fill: none; stroke: #91a4ad; stroke-width: 2; stroke-dasharray: 6 7; }
+  </style>
+
+  <rect width="640" height="574" rx="20" fill="#101417"/>
+  <text class="title" x="22" y="49">One asteroid becomes two</text>
+  <g class="line">
+    <path d="M526 44h26l18-18h35m-25 20 8 8h17"/>
+    <circle cx="611" cy="26" r="5"/>
+    <circle cx="611" cy="54" r="5"/>
+  </g>
+
+  <rect class="panel" x="20" y="80" width="600" height="344" rx="16"/>
+  <!-- The incoming arrow is 200 units long. Both outgoing arrows are 240. -->
+  <path class="guide" d="M310 252h275"/>
+  <circle cx="110" cy="252" r="58" fill="#152b27" stroke="#78e6bf" stroke-width="3"/>
+  <text class="heading mint" x="110" y="165">Original</text>
+  <text class="mint" x="209" y="232">1×</text>
+  <path class="line" d="M110 252h200m-14-9 14 9-14 9"/>
+  <circle class="mint" cx="110" cy="252" r="5"/>
+
+  <!-- Rotating the outgoing arrows keeps the angles and speeds exact. -->
+  <g class="line signal">
+    <g transform="rotate(-30 310 252)">
+      <circle cx="550" cy="252" r="30" fill="#182733"/>
+      <path d="M310 252h240m-14-9 14 9-14 9"/>
+    </g>
+    <g transform="rotate(30 310 252)">
+      <circle cx="550" cy="252" r="30" fill="#182733"/>
+      <path d="M310 252h240m-14-9 14 9-14 9"/>
+    </g>
+    <path d="M379.28 212a80 80 0 0 1 0 80"/>
+  </g>
+  <circle cx="310" cy="252" r="6" fill="#f4f7f6"/>
+  <text class="blue" x="429" y="229">30°</text>
+  <text class="blue" x="429" y="292">30°</text>
+  <text class="heading blue" x="419" y="142">1.2×</text>
+  <text class="heading blue" x="419" y="380">1.2×</text>
+  <text x="307" y="311">Split</text>
+
+  <rect class="bluePanel" x="20" y="444" width="600" height="110" rx="14"/>
+  <text class="heading blue" x="320" y="488">Both pieces move 20% faster.</text>
+  <text x="320" y="526">Each split uses a random angle from 20° to 50°.</text>
+</svg>

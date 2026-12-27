@@ -1,10 +1,16 @@
 # AI Coding Agent and Harness
 
+![The model picks the next step and my Python harness runs the tools. In this example the agent reports changing division’s precedence from 3 to 2.](/images/ai-agent/ai-agent-overview.svg)
+[View the coding agent overview at full size](/images/ai-agent/ai-agent-overview.svg)
+
 Built my own terminal-based AI coding agent and wrote a harness for it in Python. It can rummage through my files, read and edit code, run Python scripts and attempt to fix bugs.
 
 I wanted to understand how coding assistants like Claude Code and the agents you’d find in Cursor actually work behind the scenes.
 
 Mine is considerably simpler. It currently has tools and only remembers what happens during a single run. I’d like to improve its sandboxing, experiment with MCP and RAG and eventually build a GUI for it.
+
+![When I ask what it can do, the agent lists its file tools and explains how it can run Python scripts.](/images/ai-agent/ai-agent-capabilities.png)
+[View the agent’s reply at full size](/images/ai-agent/ai-agent-capabilities.png)
 
 [View the agent and harness on GitHub](https://github.com/Yukrappenschitz/BuildAnAIAgent)
 
@@ -12,8 +18,8 @@ Mine is considerably simpler. It currently has tools and only remembers what hap
 
 I wrote custom tools in Python. They let the agent list the contents of a directory, read a file, write a file or run a Python script.
 
-![When I ask what it can do, the agent lists its file tools and explains how it can run Python scripts.](/images/ai-agent/ai-agent-capabilities.png)
-[View the agent’s reply at full size](/images/ai-agent/ai-agent-capabilities.png)
+![The agent lists files, reads code, runs Python and writes a file. It says it gave division and multiplication equal precedence in calculator.py and all nine tests passed.](/images/ai-agent/calculator-precedence-fix.png)
+[View the tool calls and the agent’s reported fix at full size](/images/ai-agent/calculator-precedence-fix.png)
 
 Using the OpenAI SDK to send prompts and a description of each tool to the model through OpenRouter. By default, I use `openrouter/free`, which randomly picks a free model that supports tool calling for each request.
 
@@ -31,6 +37,9 @@ I wrote the fairies in Python fueld by copius amounts of caffiene.
 
 In this case, my harness opens `calculator.py` and sends the contents back to the model. It handles communication with the model, keeps track of the conversation and executes the tools the model requests.
 
+![The model asks to read calculator.py. My Python harness runs the file reader and returns the contents to the model.](/images/ai-agent/harness-tool-call.svg)
+[View the tool call diagram at full size](/images/ai-agent/harness-tool-call.svg)
+
 More elaborate harnesses can also give models access to external tools and data through the Model Context Protocol (MCP), or retrieve relevant information using techniques like retrieval-augmented generation (RAG).
 
 Mine doesn’t do either of those things yet. If I don’t tell the model which file the bug is in, it can start by asking my harness for a list of files.
@@ -45,6 +54,9 @@ So it can take another shot at the bug or hallucinate some acid trip about gobli
 
 That conversation history serves as the agent’s short-term memory for the current run. More specifically, it’s a form of in-context memory, since I’m feeding the conversation history back into the model with every request. The loop keeps going until the model gives me an answer or hits the step limit.
 
+![After a crash, my harness sends the prompt, original code, edit and error back to the model so it can try again.](/images/ai-agent/conversation-history.svg)
+[View the conversation history diagram at full size](/images/ai-agent/conversation-history.svg)
+
 ## What can be configured
 
 I can choose the model, adjust its temperature and change the system prompt. Also enable verbose output to debug the harness, evaluate the model’s behavior and monitor token usage.
@@ -52,6 +64,9 @@ I can choose the model, adjust its temperature and change the system prompt. Als
 Can also configure how many characters the agent can read from a file at a time and how long a Python script is allowed to run. Currently, I’ve set those limits to 10,000 characters and 30 seconds, respectively.
 
 I can set the working directory and restrict which files the agent’s tools can access.
+
+![With the same prompt, the agent checks the working directory twice, can’t find calculator.py and asks me where it is.](/images/ai-agent/calculator-file-not-found.png)
+[View the missing file example at full size](/images/ai-agent/calculator-file-not-found.png)
 
 ## What I still need to work on
 
