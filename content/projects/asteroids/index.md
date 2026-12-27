@@ -20,7 +20,7 @@ Once I’ve drawn everything in its new position, I check whether you’ve hit a
 
 So how far does the ship move each time around the loop?
 
-I’ve set its speed to 200 pixels per second. Delta time, or `dt`, is the time in seconds between frames. Multiply the two and you get the distance the ship should move.
+I’ve set its speed to 200 pixels per second. Delta time, or `dt`, is the time elapsed between two consecutive calls to Pygame’s `Clock.tick()` method, measured in seconds after conversion. Multiply the two and you get the distance the ship should move.
 
 At 60 frames per second, the ship moves about 3.3 pixels per frame. Drop that to 30 and it moves twice as far each frame. Either way, if I hold down W for a second, the ship travels roughly 200 pixels.
 
@@ -33,7 +33,7 @@ What do a spaceship, a bullet and an asteroid have in common?
 
 As far as my collision detection code is concerned, they’re all circles.
 
-I wrote a Python class called `CircleShape` that inherits from Pygame’s `Sprite` class. That’s where I keep track of each object’s position, velocity and radius. The `Player`, `Shot` and `Asteroid` classes all inherit from `CircleShape` and each has its own `update` and `draw` methods.
+The game has a central Python class called `CircleShape` that inherits from Pygame’s `Sprite` class. That’s where I keep track of each object’s position, velocity and radius. The `Player`, `Shot` and `Asteroid` classes all inherit from `CircleShape` and each has its own `update` and `draw` methods.
 
 I also use Pygame’s sprite groups. A bullet, for example, belongs to three groups at once. It’s one of the objects I need to update, one I need to draw and one of the shots I check against the asteroids.
 
