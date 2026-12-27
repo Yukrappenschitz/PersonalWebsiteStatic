@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="154" viewBox="0 0 360 154"
      role="img" aria-labelledby="title description">
   <title id="title">Static Site Generator</title>
-  <desc id="description">A Python generator converts Markdown into HTML.</desc>
+  <desc id="description">My static site generator turns Markdown into HTML for this website.</desc>
   <style>
-    text { font: bold 19px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
+    text { font: bold 17px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #f4f7f6; }
     .line { fill: none; stroke: #78e6bf; stroke-width: 2.8; stroke-linejoin: round; stroke-linecap: round; }
     .blue { stroke: #9ccaff; }
   </style>
@@ -14,19 +14,23 @@
   </defs>
   <rect width="360" height="154" fill="#101417"/>
   <rect width="360" height="108" fill="url(#dots)"/>
-  <path d="M0 74h12l10-10h18m280 0h18l10-10h12" stroke="#386058" stroke-width="2" fill="none"/>
-  <rect x="24" y="29" width="70" height="70" rx="16" fill="#182733" stroke="#557ba0"/>
-  <rect x="140" y="24" width="80" height="80" rx="18" fill="#152b27" stroke="#589b87" stroke-width="2"/>
-  <rect x="266" y="29" width="70" height="70" rx="16" fill="#182733" stroke="#557ba0"/>
-  <g class="line">
-    <!-- Source document, generator and browser -->
-    <path class="blue" d="M42 42h23l11 11v33H42zM65 42v11h11M51 57l-2 12m10-12-2 12m-10-9h15m-16 6h15m-12 11h19"/>
-    <path d="M102 64h30m-6-6 6 6-6 6M228 64h30m-6-6 6 6-6 6"/>
-    <path d="M168 51l-13 13 13 13m24-26 13 13-13 13m-7-32-10 38"/>
-    <rect class="blue" x="277" y="44" width="48" height="40" rx="4"/>
-    <path class="blue" d="M277 54h48m-40 8h12v14h-12zm18 0h14m-14 7h14m-14 7h8"/>
+  <!-- Markdown, generator, HTML document and browser -->
+  <g fill="#182733" stroke="#557ba0">
+    <rect x="21" y="27" width="56" height="58" rx="13"/>
+    <rect x="205" y="27" width="56" height="58" rx="13"/>
+    <rect x="289" y="27" width="56" height="58" rx="13"/>
   </g>
-  <text x="59" y="134">Markdown</text>
-  <text x="180" y="134" style="fill:#78e6bf">Python</text>
-  <text x="301" y="134">HTML</text>
+  <rect x="113" y="23" width="64" height="66" rx="15" fill="#152b27" stroke="#589b87" stroke-width="2"/>
+  <g class="line">
+    <path d="M84 56h22m-5-5 5 5-5 5M184 56h14m-5-5 5 5-5 5M268 56h14m-5-5 5 5-5 5"/>
+    <path class="blue" d="M34 37h20l10 10v28H34zM54 37v10h10M44 51l-3 15m12-15-3 15m-11-11h17m-18 7h17"/>
+    <path d="M135 45l-11 11 11 11m20-22 11 11-11 11m-6-27-8 32"/>
+    <path class="blue" d="M218 37h20l10 10v28h-30zM238 37v10h10m-20 7-5 6 5 6m10-12 5 6-5 6m-4-14-3 16"/>
+    <rect class="blue" x="297" y="39" width="40" height="34" rx="4"/>
+    <path class="blue" d="M297 48h40m-33 7h9v11h-9zm15 0h11m-11 6h11m-11 6h6"/>
+  </g>
+  <text x="49" y="116">Markdown</text>
+  <text x="145" y="116" style="fill:#78e6bf">Static Site<tspan x="145" dy="21">Generator</tspan></text>
+  <text x="233" y="116">HTML</text>
+  <text x="317" y="116">Website</text>
 </svg>

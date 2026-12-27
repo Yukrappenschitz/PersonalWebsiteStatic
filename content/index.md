@@ -20,8 +20,8 @@ I want to write the microcode for the chip and build a small operating system fr
 
 ## Selected projects
 
-- ![My devices connect to a Proxmox server with encrypted off-site backups.](/images/home/home-server.svg) [Home Server](/projects/home-server/) I turned an old PC into a home server using Proxmox VE. I set up network storage, remote access, monitoring and alerts. I also automated off-site backups and tested restoring them.
+- ![My devices connect to my Proxmox server for backups and services.](/images/home/home-server.svg) [Home Server](/projects/home-server/) I turned an old PC into a home server using Proxmox VE. I set up network storage, remote access, monitoring and alerts. I also automated off-site backups and tested restoring them.
 - ![The model requests tools through my Python harness and gets the results back.](/images/home/ai-agent.svg) [AI Coding Agent and Harness](/projects/ai-agent/) I built a terminal-based AI coding agent and wrote a Python harness that lets it read and edit files, run scripts and attempt to fix bugs. [View on GitHub](https://github.com/Yukrappenschitz/BuildAnAIAgent)
-- ![My Python generator turns Markdown into HTML.](/images/home/site-generator.svg) [Static Site Generator](/projects/site-generator/) I wrote my own static site generator and Markdown parser in Python, along with unit tests and build scripts. You’re looking at the result. [View on GitHub](https://github.com/Yukrappenschitz/StaticSiteGenerator)
+- ![My static site generator turns Markdown into HTML for this website.](/images/home/site-generator.svg) [Static Site Generator](/projects/site-generator/) I wrote my own static site generator and Markdown parser in Python, along with unit tests and build scripts. You’re looking at the result. [View on GitHub](https://github.com/Yukrappenschitz/StaticSiteGenerator)
 
 [All projects →](/projects/)
